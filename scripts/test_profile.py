@@ -72,6 +72,12 @@ def test_assets_exist_and_valid() -> None:
                          "kars": (442, 182), "igdir": (442, 182)}
                 if name in sizes:
                     assert tuple(map(int, root.attrib["viewBox"].split()[2:])) == sizes[name]
+            if not theme.endswith("-mobile"):
+                sizes = {"hero-motion": (900, 238), "runtime-motion": (900, 322),
+                         "linta": (900, 251), "arkel": (900, 181),
+                         "kars": (442, 182), "igdir": (442, 182)}
+                if name in sizes:
+                    assert tuple(map(int, root.attrib["viewBox"].split()[2:])) == sizes[name]
             assert root.findall(".//{*}text"), f"Missing vector text in {p}"
             assert "<script" not in raw and "data:image/png" not in raw
             if name in ("kars", "igdir"):
@@ -87,7 +93,10 @@ def test_readme_references_and_links() -> None:
     refs = re.findall(r'(?:src|srcset)="([^"]+)"', content)
     assert len(set(refs)) == len(THEMES) * (len(ANIMATED) + len(SECTIONS))
     assert content.count("<picture>") == len(SECTIONS)
-    assert content.count("(prefers-reduced-motion: reduce)") == 8
+    still_sources = re.findall(r'<source media="([^"]+)" srcset="[^"]+-still.svg"', content)
+    assert len(still_sources) == 8
+    assert all("(prefers-reduced-motion: reduce)" in query
+               for media in still_sources for query in media.split(","))
     for ref in refs:
         assert ref.endswith(".svg") and not ref.startswith("http"), f"External image dependency: {ref}"
         assert (REPO_ROOT / ref).exists(), f"Broken local asset reference: {ref}"
