@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="122" viewBox="0 0 900 122" fill="none" role="img">
+  <style>
+    @keyframes driftA {
+      0% { stroke-dashoffset: 36; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes driftB {
+      0% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: 36; }
+    }
+    .trace-a {
+      stroke-dasharray: 4 32;
+      animation: driftA 4.2s linear infinite;
+    }
+    .trace-b {
+      stroke-dasharray: 4 32;
+      animation: driftB 5.6s linear infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .trace-a, .trace-b { animation: none; stroke-dasharray: none; opacity: 0.35; }
+    }
+  </style>
+
+  <!-- Quiet editorial typography directly on GitHub canvas -->
+  <text x="0" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-1.0" fill="#1F2328">Enes Çelebi</text>
+  <text x="2" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#57606A">Backend &amp; DevOps Engineer<tspan dx="10" fill="#6E7781">/</tspan><tspan dx="10" fill="#57606A">Distributed Systems &amp; Cloud Infrastructure</tspan></text>
+  <text x="2" y="99" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#6E7781">Istanbul, Türkiye  ·  Architecture &amp; DevOps Lead @ TECHNATOLIA</text>
+
+  <!-- Quiet minimalist geometric signal traces on right (no boxes, no noise) -->
+  <g transform="translate(658, 22)">
+    <line x1="0" y1="14" x2="242" y2="14" stroke="#D8DEE4" stroke-width="1"/>
+    <line x1="0" y1="14" x2="242" y2="14" stroke="#0969DA" stroke-width="1.3" stroke-linecap="round" class="trace-a"/>
+    <circle cx="0" cy="14" r="2.2" fill="#6E7781"/>
+    <circle cx="96" cy="14" r="2.6" fill="#0969DA"/>
+    <circle cx="242" cy="14" r="2.2" fill="#6E7781"/>
+
+    <line x1="36" y1="40" x2="242" y2="40" stroke="#D8DEE4" stroke-width="1"/>
+    <line x1="36" y1="40" x2="242" y2="40" stroke="#1A7F37" stroke-width="1.3" stroke-linecap="round" class="trace-b"/>
+    <circle cx="36" cy="40" r="2.2" fill="#6E7781"/>
+    <circle cx="164" cy="40" r="2.6" fill="#1A7F37"/>
+    <circle cx="242" cy="40" r="2.2" fill="#6E7781"/>
+
+    <line x1="72" y1="66" x2="242" y2="66" stroke="#D8DEE4" stroke-width="1"/>
+    <circle cx="72" cy="66" r="2.2" fill="#6E7781"/>
+    <circle cx="206" cy="66" r="2.2" fill="#6E7781"/>
+    <circle cx="242" cy="66" r="2.2" fill="#6E7781"/>
+
+    <path d="M96 14 L96 40 M164 40 L164 66" stroke="#D8DEE4" stroke-width="1" stroke-dasharray="2 3"/>
+  </g>
+
+  <line x1="0" y1="121" x2="900" y2="121" stroke="#D8DEE4" stroke-width="1"/>
+</svg>

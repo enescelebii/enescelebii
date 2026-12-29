@@ -1,72 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="322" viewBox="0 0 900 322" fill="none" role="img">
-<style>
-
-    @keyframes flowDash {
-      from { stroke-dashoffset: 24; }
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" fill="none" role="img">
+  <style>
+    @keyframes sigFlow {
+      from { stroke-dashoffset: 18; }
       to { stroke-dashoffset: 0; }
     }
-    .flow-blue {
-      stroke-dasharray: 4 4;
-      animation: flowDash 1.4s linear infinite;
+    .sig-a {
+      stroke-dasharray: 3 6;
+      animation: sigFlow 1.8s linear infinite;
     }
-    .flow-green {
-      stroke-dasharray: 4 4;
-      animation: flowDash 1.8s linear infinite;
+    .sig-b {
+      stroke-dasharray: 3 6;
+      animation: sigFlow 2.2s linear infinite;
     }
     @media (prefers-reduced-motion: reduce) {
-      .flow-blue, .flow-green { animation: none; stroke-dasharray: none; }
+      .sig-a, .sig-b { animation: none; stroke-dasharray: none; }
     }
-    
-</style>
-<defs>
-<linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#F6F8FA"/></linearGradient>
-<pattern id="archDots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#6E7781" opacity="0.20"/></pattern><linearGradient id="archDotsFade" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.25"/><stop offset="100%" stop-color="#FFFFFF" stop-opacity="1"/></linearGradient><mask id="archDotsMask"><rect width="100%" height="100%" fill="url(#archDotsFade)"/></mask>
-<marker id="arrBlue" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1.5L7 4L1 6.5" fill="none" stroke="#0969DA" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
-<marker id="arrGreen" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1.5L7 4L1 6.5" fill="none" stroke="#1A7F37" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
-</defs>
+  </style>
+  <defs>
+    <marker id="mA" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M1 1.5L7 4L1 6.5" fill="none" stroke="#0969DA" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="mB" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M1 1.5L7 4L1 6.5" fill="none" stroke="#1A7F37" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
 
-    <rect x="0.5" y="0.5" width="899" height="321" rx="12" fill="url(#cardBg)" stroke="#D0D7DE" stroke-width="1"/>
-    <rect x="1" y="1" width="898" height="320" rx="11" fill="url(#archDots)" mask="url(#archDotsMask)"/>
-
-    <!-- Header bar -->
-    <text x="24" y="29" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.8" font-weight="600" letter-spacing="0.8" fill="#1F2328">PRODUCTION ARCHITECTURE · RUNTIME &amp; DEVSECOPS FLOW</text>
-
-    <!-- Legend -->
-    <circle cx="578" cy="25" r="3" fill="#0969DA"/>
-    <text x="586" y="28.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" fill="#6E7781">Request Flow</text>
-    <circle cx="678" cy="25" r="3" fill="#9A6700"/>
-    <text x="686" y="28.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" fill="#6E7781">Security Gate</text>
-    <circle cx="786" cy="25" r="3" fill="#1A7F37"/>
-    <text x="794" y="28.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" fill="#6E7781">CI/CD Delivery</text>
-
-    <line x1="24" y1="42" x2="876" y2="42" stroke="#E1E6EC" stroke-width="1"/>
-
-    <!-- Band 1 Label -->
-    <text x="24" y="62" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.6" fill="#0969DA">DISTRIBUTED AI RUNTIME (LINTA AI + DESKTOP AGENT)</text>
-    <rect x="24" y="72" width="148" height="68" rx="8" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.2"/><circle cx="37" cy="88" r="2.8" fill="#6E7781"/><text x="46" y="91.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.2" font-weight="600" letter-spacing="0.5" fill="#6E7781">CLIENTS</text><text x="36" y="111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#1F2328">Web · Mobile</text><text x="36" y="128" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" fill="#57606A">Desktop Agent</text>
-<line x1="174" y1="106.0" x2="197" y2="106.0" stroke="#0969DA" stroke-width="1.6" class="flow-blue" marker-end="url(#arrBlue)"/>
-<rect x="200" y="72" width="148" height="68" rx="8" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.2"/><circle cx="213" cy="88" r="2.8" fill="#0969DA"/><text x="222" y="91.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.2" font-weight="600" letter-spacing="0.5" fill="#0969DA">EDGE &amp; AUTH</text><text x="212" y="111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#1F2328">Keycloak OIDC</text><text x="212" y="128" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" fill="#57606A">Redis Rate Limit</text>
-<line x1="350" y1="106.0" x2="373" y2="106.0" stroke="#0969DA" stroke-width="1.6" class="flow-blue" marker-end="url(#arrBlue)"/>
-<rect x="376" y="72" width="148" height="68" rx="8" fill="#F6F8FA" stroke="#54AEFF" stroke-width="1.2"/><circle cx="389" cy="88" r="2.8" fill="#0969DA"/><text x="398" y="91.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.2" font-weight="600" letter-spacing="0.5" fill="#0969DA">CORE &amp; ORCH</text><text x="388" y="111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#1F2328">.NET 10 LTS API</text><text x="388" y="128" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" fill="#57606A">MCP · SSE Stream</text>
-<line x1="526" y1="106.0" x2="549" y2="106.0" stroke="#0969DA" stroke-width="1.6" class="flow-blue" marker-end="url(#arrBlue)"/>
-<rect x="552" y="72" width="148" height="68" rx="8" fill="#F6F8FA" stroke="#D4A72C" stroke-width="1.2"/><circle cx="565" cy="88" r="2.8" fill="#9A6700"/><text x="574" y="91.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.2" font-weight="600" letter-spacing="0.5" fill="#9A6700">GUARDRAILS</text><text x="564" y="111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#1F2328">Prompt Guard 2</text><text x="564" y="128" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" fill="#57606A">&lt;15ms · Token Fence</text>
-<line x1="702" y1="106.0" x2="725" y2="106.0" stroke="#0969DA" stroke-width="1.6" class="flow-blue" marker-end="url(#arrBlue)"/>
-<rect x="728" y="72" width="148" height="68" rx="8" fill="#F6F8FA" stroke="#54AEFF" stroke-width="1.2"/><circle cx="741" cy="88" r="2.8" fill="#0969DA"/><text x="750" y="91.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.2" font-weight="600" letter-spacing="0.5" fill="#0969DA">AI &amp; RAG</text><text x="740" y="111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#1F2328">Multi-GPU vLLM</text><text x="740" y="128" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" fill="#57606A">Qdrant + BM25</text>
-    <text x="24" y="160" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" fill="#6E7781">Endpoint zero-trust approval cards  ·  Spotlighting nonce RAG isolation  ·  Sliding-window post-inference streaming guard</text>
-
-    <line x1="24" y1="176" x2="876" y2="176" stroke="#E1E6EC" stroke-width="1"/>
-
-    <!-- Band 2 Label -->
-    <text x="24" y="198" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.6" fill="#1A7F37">AUTOMATED DEVSECOPS DELIVERY PIPELINE (GITHUB ACTIONS)</text>
-    <rect x="24" y="208" width="148" height="68" rx="8" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.2"/><circle cx="37" cy="224" r="2.8" fill="#6E7781"/><text x="46" y="227.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.2" font-weight="600" letter-spacing="0.5" fill="#6E7781">01 FILTER</text><text x="36" y="247" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#1F2328">paths-filter</text><text x="36" y="264" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" fill="#57606A">Monorepo Matrix</text>
-<line x1="174" y1="242.0" x2="197" y2="242.0" stroke="#1A7F37" stroke-width="1.6" class="flow-green" marker-end="url(#arrGreen)"/>
-<rect x="200" y="208" width="148" height="68" rx="8" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.2"/><circle cx="213" cy="224" r="2.8" fill="#1A7F37"/><text x="222" y="227.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.2" font-weight="600" letter-spacing="0.5" fill="#1A7F37">02 VERIFY</text><text x="212" y="247" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#1F2328">Testcontainers</text><text x="212" y="264" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" fill="#57606A">Isolated Postgres</text>
-<line x1="350" y1="242.0" x2="373" y2="242.0" stroke="#1A7F37" stroke-width="1.6" class="flow-green" marker-end="url(#arrGreen)"/>
-<rect x="376" y="208" width="148" height="68" rx="8" fill="#F6F8FA" stroke="#D4A72C" stroke-width="1.2"/><circle cx="389" cy="224" r="2.8" fill="#9A6700"/><text x="398" y="227.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.2" font-weight="600" letter-spacing="0.5" fill="#9A6700">03 SECURE</text><text x="388" y="247" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#1F2328">Semgrep · Trivy</text><text x="388" y="264" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" fill="#57606A">Gitleaks Gates</text>
-<line x1="526" y1="242.0" x2="549" y2="242.0" stroke="#1A7F37" stroke-width="1.6" class="flow-green" marker-end="url(#arrGreen)"/>
-<rect x="552" y="208" width="148" height="68" rx="8" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.2"/><circle cx="565" cy="224" r="2.8" fill="#1A7F37"/><text x="574" y="227.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.2" font-weight="600" letter-spacing="0.5" fill="#1A7F37">04 PACKAGE</text><text x="564" y="247" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#1F2328">Multi-Stage Docker</text><text x="564" y="264" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" fill="#57606A">GHCR SemVer</text>
-<line x1="702" y1="242.0" x2="725" y2="242.0" stroke="#1A7F37" stroke-width="1.6" class="flow-green" marker-end="url(#arrGreen)"/>
-<rect x="728" y="208" width="148" height="68" rx="8" fill="#F6F8FA" stroke="#4AC26B" stroke-width="1.2"/><circle cx="741" cy="224" r="2.8" fill="#1A7F37"/><text x="750" y="227.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.2" font-weight="600" letter-spacing="0.5" fill="#1A7F37">05 DEPLOY</text><text x="740" y="247" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#1F2328">Self-Hosted CI</text><text x="740" y="264" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" fill="#57606A">Linux Production</text>
-    <text x="24" y="297" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" fill="#6E7781">Parallel self-hosted Linux runners  ·  Zero-secret scanning &amp; SBOM/CVE checks  ·  Semantic release container gating</text>
-    
+  <text x="0" y="18" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.9" fill="#6E7781">LINTA AI · DISTRIBUTED RUNTIME</text>
+<rect x="0.5" y="32.5" width="151" height="53" rx="6" fill="none" stroke="#D8DEE4" stroke-width="1"/><text x="12" y="55" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" font-weight="600" fill="#1F2328">Clients</text><text x="12" y="73" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#57606A">Web · Mobile · Desktop</text>
+<line x1="155" y1="59.0" x2="183" y2="59.0" stroke="#D8DEE4" stroke-width="1"/><line x1="155" y1="59.0" x2="183" y2="59.0" stroke="#0969DA" stroke-width="1.35" class="sig-a" marker-end="url(#mA)"/>
+<rect x="187.5" y="32.5" width="151" height="53" rx="6" fill="none" stroke="#D8DEE4" stroke-width="1"/><text x="199" y="55" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" font-weight="600" fill="#1F2328">Edge &amp; Auth</text><text x="199" y="73" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#57606A">Keycloak · Redis</text>
+<line x1="342" y1="59.0" x2="370" y2="59.0" stroke="#D8DEE4" stroke-width="1"/><line x1="342" y1="59.0" x2="370" y2="59.0" stroke="#0969DA" stroke-width="1.35" class="sig-a" marker-end="url(#mA)"/>
+<rect x="374.5" y="32.5" width="151" height="53" rx="6" fill="none" stroke="#0969DA" stroke-width="1.35"/><text x="386" y="55" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" font-weight="600" fill="#1F2328">.NET 10 Core</text><text x="386" y="73" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#57606A">API · Orchestrator · MCP</text>
+<line x1="529" y1="59.0" x2="557" y2="59.0" stroke="#D8DEE4" stroke-width="1"/><line x1="529" y1="59.0" x2="557" y2="59.0" stroke="#0969DA" stroke-width="1.35" class="sig-a" marker-end="url(#mA)"/>
+<rect x="561.5" y="32.5" width="151" height="53" rx="6" fill="none" stroke="#0969DA" stroke-width="1.35"/><text x="573" y="55" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" font-weight="600" fill="#1F2328">LLM Guardrails</text><text x="573" y="73" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#57606A">Prompt Guard 2 &lt;15ms</text>
+<line x1="716" y1="59.0" x2="744" y2="59.0" stroke="#D8DEE4" stroke-width="1"/><line x1="716" y1="59.0" x2="744" y2="59.0" stroke="#0969DA" stroke-width="1.35" class="sig-a" marker-end="url(#mA)"/>
+<rect x="748.5" y="32.5" width="151" height="53" rx="6" fill="none" stroke="#D8DEE4" stroke-width="1"/><text x="760" y="55" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" font-weight="600" fill="#1F2328">AI &amp; RAG</text><text x="760" y="73" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#57606A">Multi-GPU vLLM · Qdrant</text>
+  <line x1="0" y1="112" x2="900" y2="112" stroke="#D8DEE4" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="0" y="138" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.9" fill="#6E7781">DEVSECOPS · AUTOMATED RELEASE PIPELINE</text>
+<rect x="0.5" y="152.5" width="151" height="53" rx="6" fill="none" stroke="#D8DEE4" stroke-width="1"/><text x="12" y="175" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" font-weight="600" fill="#1F2328">Monorepo CI</text><text x="12" y="193" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#57606A">paths-filter matrix</text>
+<line x1="155" y1="179.0" x2="183" y2="179.0" stroke="#D8DEE4" stroke-width="1"/><line x1="155" y1="179.0" x2="183" y2="179.0" stroke="#1A7F37" stroke-width="1.35" class="sig-b" marker-end="url(#mB)"/>
+<rect x="187.5" y="152.5" width="151" height="53" rx="6" fill="none" stroke="#D8DEE4" stroke-width="1"/><text x="199" y="175" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" font-weight="600" fill="#1F2328">Integration</text><text x="199" y="193" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#57606A">Testcontainers PG</text>
+<line x1="342" y1="179.0" x2="370" y2="179.0" stroke="#D8DEE4" stroke-width="1"/><line x1="342" y1="179.0" x2="370" y2="179.0" stroke="#1A7F37" stroke-width="1.35" class="sig-b" marker-end="url(#mB)"/>
+<rect x="374.5" y="152.5" width="151" height="53" rx="6" fill="none" stroke="#1A7F37" stroke-width="1.35"/><text x="386" y="175" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" font-weight="600" fill="#1F2328">Security Gate</text><text x="386" y="193" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#57606A">Semgrep · Trivy · Leaks</text>
+<line x1="529" y1="179.0" x2="557" y2="179.0" stroke="#D8DEE4" stroke-width="1"/><line x1="529" y1="179.0" x2="557" y2="179.0" stroke="#1A7F37" stroke-width="1.35" class="sig-b" marker-end="url(#mB)"/>
+<rect x="561.5" y="152.5" width="151" height="53" rx="6" fill="none" stroke="#D8DEE4" stroke-width="1"/><text x="573" y="175" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" font-weight="600" fill="#1F2328">Artifacts</text><text x="573" y="193" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#57606A">Docker · GHCR SemVer</text>
+<line x1="716" y1="179.0" x2="744" y2="179.0" stroke="#D8DEE4" stroke-width="1"/><line x1="716" y1="179.0" x2="744" y2="179.0" stroke="#1A7F37" stroke-width="1.35" class="sig-b" marker-end="url(#mB)"/>
+<rect x="748.5" y="152.5" width="151" height="53" rx="6" fill="none" stroke="#D8DEE4" stroke-width="1"/><text x="760" y="175" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" font-weight="600" fill="#1F2328">Production</text><text x="760" y="193" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#57606A">Self-Hosted Linux</text>
 </svg>
