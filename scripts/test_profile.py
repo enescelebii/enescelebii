@@ -47,7 +47,7 @@ FORBIDDEN_PATTERNS = [
 def test_assets_exist_and_valid() -> None:
     for theme in THEMES:
         for svg_name in ANIMATED:
-            p = ASSETS_DIR / theme / svg_name
+            p = ASSETS_DIR / ("cards-" + theme) / svg_name
             assert p.exists(), f"Missing SVG: {p}"
             raw = p.read_text(encoding="utf-8")
             root = ET.fromstring(raw)
@@ -57,9 +57,21 @@ def test_assets_exist_and_valid() -> None:
 
             assert "@keyframes" in raw and "<script" not in raw
         for name in [*SECTIONS, "hero-still", "runtime-still"]:
-            p = ASSETS_DIR / theme / f"{name}.svg"
+            p = ASSETS_DIR / ("cards-" + theme) / f"{name}.svg"
             raw = p.read_text(encoding="utf-8")
             root = ET.fromstring(raw)
+            if not theme.endswith("-mobile"):
+                sizes = {"hero-motion": (900, 238), "runtime-motion": (900, 322),
+                         "linta": (900, 251), "arkel": (900, 181),
+                         "kars": (442, 182), "igdir": (442, 182)}
+                if name in sizes:
+                    assert tuple(map(int, root.attrib["viewBox"].split()[2:])) == sizes[name]
+            if not theme.endswith("-mobile"):
+                sizes = {"hero-motion": (900, 238), "runtime-motion": (900, 322),
+                         "linta": (900, 251), "arkel": (900, 181),
+                         "kars": (442, 182), "igdir": (442, 182)}
+                if name in sizes:
+                    assert tuple(map(int, root.attrib["viewBox"].split()[2:])) == sizes[name]
             assert root.findall(".//{*}text"), f"Missing vector text in {p}"
             assert "<script" not in raw and "data:image/png" not in raw
             if name in ("kars", "igdir"):

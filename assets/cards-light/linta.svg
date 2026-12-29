@@ -1,0 +1,54 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="900" height="251" viewBox="0 0 900 251" fill="none" role="img">
+
+<defs>
+<linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#fbfaf7"/><stop offset="100%" stop-color="#fbfaf7"/></linearGradient>
+</defs>
+
+    <rect x="0.5" y="0.5" width="899" height="243" rx="12" fill="url(#cardBg)" stroke="#d7d9d8" stroke-width="1"/><line x1="12" y1="1.5" x2="888" y2="1.5" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+    <rect x="0.5" y="12" width="3.5" height="220" rx="1.75" fill="#a24620"/>
+
+    <!-- Top meta -->
+    <text x="26" y="30" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8" fill="#a24620">01 · CYBERSECURITY ASSISTANT · TECHNATOLIA</text>
+    <rect x="736" y="15" width="140" height="22" rx="11" fill="#eaf6ef" stroke="#127458" stroke-width="1"/><circle cx="747" cy="26" r="3.2" fill="#127458"/><text x="756" y="29.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#127458">LIVE · linta.ai ↗</text>
+
+    <!-- Title -->
+    <text x="63" y="60" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#19232a">Linta AI<tspan dx="10" font-size="13.8" font-weight="500" fill="#414f5a">—  Cybersecurity platform and desktop agent</tspan></text>
+
+    <!-- Two cohesive sub-panels: Cloud Platform + Desktop Agent (same project) -->
+    <rect x="26" y="76" width="416" height="114" rx="8" fill="#f0efea" stroke="#f0efea" stroke-width="1"/>
+    <text x="40" y="96" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.6" fill="#a24620">AI ORCHESTRATION</text>
+    <text x="40" y="117" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#414f5a">I split the API, document search and GPU inference into</text>
+    <text x="40" y="135" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#414f5a">separate services so each can scale with demand. The</text>
+    <text x="40" y="153" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#414f5a">orchestrator combines search results with MCP tools</text>
+    <text x="40" y="171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#414f5a">and streams responses back to the client.</text>
+
+    <rect x="458" y="76" width="418" height="114" rx="8" fill="#f0efea" stroke="#f0efea" stroke-width="1"/>
+    <text x="472" y="96" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.6" fill="#a24620">DESKTOP AGENT</text>
+    <text x="472" y="117" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#414f5a">I connected the assistant to a desktop agent for Windows,</text>
+    <text x="472" y="135" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#414f5a">Linux and macOS. Users review proposed actions before</text>
+    <text x="472" y="153" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#414f5a">they run and can restore quarantined files if a detection</text>
+    <text x="472" y="171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#414f5a">turns out to be a false positive.</text>
+
+    <rect x="26" y="204" width="84" height="22" rx="5" fill="#f0efea" stroke="#d7d9d8" stroke-width="1"/><text x="68.0" y="218.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.0" font-weight="500" fill="#414f5a">.NET 10 LTS</text>
+<rect x="116" y="204" width="59" height="22" rx="5" fill="#f0efea" stroke="#d7d9d8" stroke-width="1"/><text x="145.5" y="218.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.0" font-weight="500" fill="#414f5a">FastAPI</text>
+<rect x="181" y="204" width="103" height="22" rx="5" fill="#f0efea" stroke="#d7d9d8" stroke-width="1"/><text x="232.5" y="218.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.0" font-weight="500" fill="#414f5a">Multi-GPU vLLM</text>
+<rect x="290" y="204" width="97" height="22" rx="5" fill="#f0efea" stroke="#d7d9d8" stroke-width="1"/><text x="338.5" y="218.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.0" font-weight="500" fill="#414f5a">Qdrant + BM25</text>
+<rect x="393" y="204" width="36" height="22" rx="5" fill="#f0efea" stroke="#d7d9d8" stroke-width="1"/><text x="411.0" y="218.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.0" font-weight="500" fill="#414f5a">MCP</text>
+<rect x="435" y="204" width="66" height="22" rx="5" fill="#f0efea" stroke="#d7d9d8" stroke-width="1"/><text x="468.0" y="218.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.0" font-weight="500" fill="#414f5a">Avalonia</text>
+<rect x="507" y="204" width="103" height="22" rx="5" fill="#f0efea" stroke="#d7d9d8" stroke-width="1"/><text x="558.5" y="218.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.0" font-weight="500" fill="#414f5a">Prompt Guard 2</text>
+<rect x="616" y="204" width="97" height="22" rx="5" fill="#f0efea" stroke="#d7d9d8" stroke-width="1"/><text x="664.5" y="218.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.0" font-weight="500" fill="#414f5a">Keycloak OIDC</text>
+<rect x="719" y="204" width="47" height="22" rx="5" fill="#f0efea" stroke="#d7d9d8" stroke-width="1"/><text x="742.5" y="218.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.0" font-weight="500" fill="#414f5a">Redis</text>
+<rect x="772" y="204" width="72" height="22" rx="5" fill="#f0efea" stroke="#d7d9d8" stroke-width="1"/><text x="808.0" y="218.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.0" font-weight="500" fill="#414f5a">DevSecOps</text>
+
+<svg x="25" y="37" width="28" height="28" xmlns="http://www.w3.org/2000/svg" viewBox="110 70 692 700">
+  <defs>
+    <radialGradient id="linta-mark-grad" cx="159.82" cy="452.29" fx="159.82" fy="452.29" r="637.29" gradientUnits="userSpaceOnUse">
+      <stop offset="0.14" stop-color="#00bebb"/>
+      <stop offset="0.55" stop-color="#570eaf"/>
+      <stop offset="0.69" stop-color="#6f09bc"/>
+      <stop offset="0.97" stop-color="#ab00de"/>
+    </radialGradient>
+  </defs>
+  <rect x="205.77" y="121.26" width="222.54" height="222.54" rx="111.27" ry="111.27" fill="url(#linta-mark-grad)"/>
+  <path fill="url(#linta-mark-grad)" d="M707.07,606.66c-.67,20.47-.81,31.08-3.54,45.64-1.78,9.51-6.17,29.09-17.14,46.93-3.93,6.39-8.8,12.71-16.77,16.98-5.21,2.79-9.84,3.69-11.46,3.96-8.46,1.39-16.84-.48-25.77-4.13-3.79-1.55-7.7-3.45-11.72-5.57q-.06,0-.06-.06c-4.65-3.79-9.48-7.41-14.53-10.74-8.56-5.69-17.64-10.63-27.17-14.71-9.19-4.02-18.84-7.18-28.78-9.48-12.75-3.04-26.08-4.65-39.75-4.65h-8.45c-6.38,0-12.7.34-18.9,1.09-28.95,3.04-55.72,13.33-78.65,29.01-1.55.69-3.04,1.38-4.6,2.13-27.12,12.18-55.44,21.43-95.59,13.16-13.79-2.87-72.1-14.94-91.74-61.3-4.25-9.94-6.38-20.85-6.66-31.88.06-2.87.17-5.69.46-8.45,2.59-26.71,14.48-50.73,32.46-68.65,8.22-8.22,17.69-15.17,28.15-20.57,8.5-2.81,17.41-4.25,26.6-4.77,25.45-1.44,53.08,4.19,80.37,7.01,9.71,1.03,19.3,1.72,28.78,1.49,19.65-.23,38.6-3.96,55.84-14.99,1.49-.98,2.99-1.95,4.42-3.04,9.77-7.12,17.29-15.68,23.15-25.33.23-.17.34-.35.34-.52,5.34-7.29,13.16-19.47,18.62-35.97,8.61-26,7.03-49.66,5.22-76.74-1.01-15.09-3.59-39.05-3.5-53.31.09-13.81,1.32-27.52,1.32-27.52,0-.23,0-.4.06-.63,1.67-16.89,5-33.26,9.77-49.06,2.93-9.72,6.81-22.56,14.79-38.1,7.31-14.22,14.75-28.71,29.96-42.56,16.44-14.97,36.61-25.13,46.42-29.07.29-.12.57-.29.86-.4,13.96-5.86,28.03-9.54,40.56-10.4,13.62-.92,25.45,1.49,33.49,8.04,33.89,27.46-30.39,102.72-31.71,216.58-.23,16.03.8,32.8,3.56,50.38.34,2.13.69,4.25,1.09,6.43,6.32,35.39,17.29,60.67,27.4,85.71,2.13,5.34,4.25,10.68,6.26,16.09,7.41,19.99,13.62,41.19,15.8,68.42.92,10.23,1.15,21.31.75,33.55Z"/>
+</svg></svg>

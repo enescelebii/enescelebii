@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="232" height="241" viewBox="0 0 232 241"><rect x=".5" y=".5" width="231" height="240" rx="11" fill="#161c22" stroke="#333d46"/><g transform="translate(12 7)">
+
+<text x="0" y="32" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" font-style="normal" letter-spacing="-0.7" fill="rgb(245, 242, 233)" textLength="97.47" lengthAdjust="spacingAndGlyphs">E-Commerce</text>
+<text x="0" y="54.5" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" font-style="normal" letter-spacing="-0.7" fill="rgb(245, 242, 233)" textLength="102.3" lengthAdjust="spacingAndGlyphs">Microservices</text>
+<text x="190.08" y="33" font-family="Segoe UI Symbol, Arial, sans-serif" font-size="19" font-weight="400" font-style="normal" fill="rgb(239, 173, 128)" textLength="13.92" lengthAdjust="spacingAndGlyphs">↗</text>
+<text x="0" y="90" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" font-style="normal" fill="rgb(185, 193, 199)" textLength="192.91" lengthAdjust="spacingAndGlyphs">Track requests across order,</text>
+<text x="0" y="112.88" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" font-style="normal" fill="rgb(185, 193, 199)" textLength="176.95" lengthAdjust="spacingAndGlyphs">payment and notification</text>
+<text x="0" y="135.75" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" font-style="normal" fill="rgb(185, 193, 199)" textLength="140.89" lengthAdjust="spacingAndGlyphs">services with Zipkin.</text>
+<text x="0" y="200" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="700" font-style="normal" fill="rgb(239, 173, 128)" textLength="192.44" lengthAdjust="spacingAndGlyphs">Spring Cloud / Keycloak /</text>
+<text x="0" y="217" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="700" font-style="normal" fill="rgb(239, 173, 128)" textLength="46.19" lengthAdjust="spacingAndGlyphs">Zipkin</text>
+</g></svg>

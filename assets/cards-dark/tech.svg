@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="153" viewBox="0 0 900 153" fill="none" role="img">
+
+<defs>
+<linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#161c22"/><stop offset="100%" stop-color="#161c22"/></linearGradient>
+</defs>
+
+    <rect x="0.5" y="0.5" width="899" height="145" rx="11" fill="url(#cardBg)" stroke="#333d46" stroke-width="1"/><line x1="11" y1="1.5" x2="889" y2="1.5" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="26" y1="41" x2="26" y2="146" stroke="#333d46" stroke-width="1.5"/><circle cx="26" cy="34" r="6.5" fill="#133029" stroke="#63cfac" stroke-width="1.5"/><circle cx="26" cy="34" r="2.8" fill="#63cfac"/>
+
+    <text x="48" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#f5f2e9">TECHNATOLIA<tspan dx="10" font-size="13.5" font-weight="500" fill="#efad80">·  Backend Developer — Architecture &amp; DevOps Lead</tspan></text>
+
+    <text x="862" y="37" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.8" font-weight="600" fill="#63cfac">Feb 2026 – Present · Istanbul, TR</text>
+    <g transform="translate(868,26)" stroke="#c0c9d1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11L11 3"/><path d="M5 3H11V9"/></g>
+
+    <circle cx="52" cy="62" r="2" fill="#c0c9d1"/><text x="62" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#c0c9d1">I lead backend architecture and release engineering for Linta AI, Arkelops and CityPortal.</text>
+<circle cx="52" cy="82" r="2" fill="#c0c9d1"/><text x="62" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#c0c9d1">I manage GPU inference, Linux deployments and the GitHub Actions pipelines that test and ship these services.</text>
+    <rect x="48" y="106" width="84" height="22" rx="5" fill="#222c34" stroke="#333d46" stroke-width="1"/><text x="90.0" y="120.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.0" font-weight="500" fill="#c0c9d1">.NET 8/9/10</text>
+<rect x="138" y="106" width="103" height="22" rx="5" fill="#222c34" stroke="#333d46" stroke-width="1"/><text x="189.5" y="120.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.0" font-weight="500" fill="#c0c9d1">Python FastAPI</text>
+<rect x="247" y="106" width="53" height="22" rx="5" fill="#222c34" stroke="#333d46" stroke-width="1"/><text x="273.5" y="120.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.0" font-weight="500" fill="#c0c9d1">Docker</text>
+<rect x="306" y="106" width="103" height="22" rx="5" fill="#222c34" stroke="#333d46" stroke-width="1"/><text x="357.5" y="120.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.0" font-weight="500" fill="#c0c9d1">GitHub Actions</text>
+<rect x="415" y="106" width="66" height="22" rx="5" fill="#222c34" stroke="#333d46" stroke-width="1"/><text x="448.0" y="120.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.0" font-weight="500" fill="#c0c9d1">Keycloak</text>
+<rect x="487" y="106" width="78" height="22" rx="5" fill="#222c34" stroke="#333d46" stroke-width="1"/><text x="526.0" y="120.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.0" font-weight="500" fill="#c0c9d1">PostgreSQL</text>
+<rect x="571" y="106" width="47" height="22" rx="5" fill="#222c34" stroke="#333d46" stroke-width="1"/><text x="594.5" y="120.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.0" font-weight="500" fill="#c0c9d1">Redis</text>
+
+</svg>
