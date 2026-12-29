@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="426" height="490" viewBox="0 0 426 490" xml:space="preserve">
+<rect x="0" y="97.2" width="426" height="1" fill="rgb(58, 66, 72)"/>
+<rect x="0" y="169.67" width="426" height="1" fill="rgb(58, 66, 72)"/>
+<rect x="0" y="267.88" width="426" height="1" fill="rgb(58, 66, 72)"/>
+<rect x="0" y="340.34" width="426" height="1" fill="rgb(58, 66, 72)"/>
+<rect x="0" y="412.81" width="426" height="1" fill="rgb(58, 66, 72)"/>
+<text x="0" y="54.73" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" font-style="normal" fill="rgb(185, 193, 199)" textLength="374.72" lengthAdjust="spacingAndGlyphs">C# · ASP.NET Core · Java · Spring Boot · Python ·</text>
+<text x="0" y="80.47" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" font-style="normal" fill="rgb(185, 193, 199)" textLength="57.5" lengthAdjust="spacingAndGlyphs">FastAPI</text>
+<text x="0" y="29" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" font-style="normal" fill="rgb(245, 242, 233)" textLength="68.78" lengthAdjust="spacingAndGlyphs">Backend</text>
+<text x="0" y="152.94" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" font-style="normal" fill="rgb(185, 193, 199)" textLength="368.72" lengthAdjust="spacingAndGlyphs">PostgreSQL · MongoDB · Redis · Kafka · Qdrant</text>
+<text x="0" y="127.2" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" font-style="normal" fill="rgb(245, 242, 233)" textLength="166.17" lengthAdjust="spacingAndGlyphs">Data and messaging</text>
+<text x="0" y="225.41" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" font-style="normal" fill="rgb(185, 193, 199)" textLength="417.47" lengthAdjust="spacingAndGlyphs">Linux · Docker · Kubernetes · Nginx · GitHub Actions ·</text>
+<text x="0" y="251.14" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" font-style="normal" fill="rgb(185, 193, 199)" textLength="71.89" lengthAdjust="spacingAndGlyphs">GitLab CI</text>
+<text x="0" y="199.67" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" font-style="normal" fill="rgb(245, 242, 233)" textLength="110.98" lengthAdjust="spacingAndGlyphs">Infrastructure</text>
+<text x="0" y="323.61" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" font-style="normal" fill="rgb(185, 193, 199)" textLength="393.11" lengthAdjust="spacingAndGlyphs">Keycloak · OIDC · RBAC · Semgrep · Trivy · Gitleaks</text>
+<text x="0" y="297.88" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" font-style="normal" fill="rgb(245, 242, 233)" textLength="65.36" lengthAdjust="spacingAndGlyphs">Security</text>
+<text x="0" y="396.08" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" font-style="normal" fill="rgb(185, 193, 199)" textLength="368.2" lengthAdjust="spacingAndGlyphs">OpenTelemetry · Prometheus · Grafana · Zipkin</text>
+<text x="0" y="370.34" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" font-style="normal" fill="rgb(245, 242, 233)" textLength="108" lengthAdjust="spacingAndGlyphs">Observability</text>
+<text x="0" y="449.81" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" font-style="normal" fill="rgb(245, 242, 233)" textLength="366.75" lengthAdjust="spacingAndGlyphs">BSc in Computer Engineering, Karabük University</text>
+<text x="0" y="473.11" font-family="Georgia, Times New Roman, serif" font-size="17" font-weight="400" font-style="italic" fill="rgb(185, 193, 199)" textLength="102.13" lengthAdjust="spacingAndGlyphs">Class of 2026</text>
+</svg>

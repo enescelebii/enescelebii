@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="440" height="176" viewBox="0 0 440 176" xml:space="preserve">
+<rect x="0" y="0" width="440" height="1" fill="rgb(58, 66, 72)"/>
+<text x="0" y="41" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="600" font-style="normal" letter-spacing="-0.7" fill="rgb(245, 242, 233)" textLength="283.73" lengthAdjust="spacingAndGlyphs">Kafka High Throughput Lab</text>
+<text x="408.42" y="41" font-family="Segoe UI Symbol, Arial, sans-serif" font-size="24" font-weight="400" font-style="normal" fill="rgb(239, 173, 128)" textLength="17.58" lengthAdjust="spacingAndGlyphs">↗</text>
+<text x="0" y="73" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" font-style="normal" fill="rgb(185, 193, 199)" textLength="410.73" lengthAdjust="spacingAndGlyphs">A local run processed 1 million messages in about 6</text>
+<text x="0" y="98.73" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" font-style="normal" fill="rgb(185, 193, 199)" textLength="200.17" lengthAdjust="spacingAndGlyphs">seconds with no final lag.</text>
+<text x="0" y="153" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="700" font-style="normal" letter-spacing="0.6" fill="rgb(239, 173, 128)" textLength="207.44" lengthAdjust="spacingAndGlyphs">Kafka / Java / Prometheus</text>
+</svg>

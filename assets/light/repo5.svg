@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="440" height="176" viewBox="0 0 440 176" xml:space="preserve">
+<rect x="0" y="0" width="440" height="1" fill="rgb(207, 211, 210)"/>
+<text x="0" y="41" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="600" font-style="normal" letter-spacing="-0.7" fill="rgb(26, 34, 38)" textLength="277.59" lengthAdjust="spacingAndGlyphs">E-Commerce Microservices</text>
+<text x="408.42" y="41" font-family="Segoe UI Symbol, Arial, sans-serif" font-size="24" font-weight="400" font-style="normal" fill="rgb(162, 70, 32)" textLength="17.58" lengthAdjust="spacingAndGlyphs">↗</text>
+<text x="0" y="73" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" font-style="normal" fill="rgb(71, 84, 92)" textLength="421.02" lengthAdjust="spacingAndGlyphs">Track requests across order, payment and notification</text>
+<text x="0" y="98.73" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" font-style="normal" fill="rgb(71, 84, 92)" textLength="158.5" lengthAdjust="spacingAndGlyphs">services with Zipkin.</text>
+<text x="0" y="153" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="700" font-style="normal" letter-spacing="0.6" fill="rgb(162, 70, 32)" textLength="265.52" lengthAdjust="spacingAndGlyphs">Spring Cloud / Keycloak / Zipkin</text>
+</svg>

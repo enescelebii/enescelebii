@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="208" height="227" viewBox="0 0 208 227" xml:space="preserve">
+<rect x="0" y="0" width="208" height="1" fill="rgb(207, 211, 210)"/>
+<text x="0" y="32" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" font-style="normal" letter-spacing="-0.7" fill="rgb(26, 34, 38)" textLength="160.31" lengthAdjust="spacingAndGlyphs">Home Energy Tracker</text>
+<text x="190.08" y="33" font-family="Segoe UI Symbol, Arial, sans-serif" font-size="19" font-weight="400" font-style="normal" fill="rgb(162, 70, 32)" textLength="13.92" lengthAdjust="spacingAndGlyphs">↗</text>
+<text x="0" y="90" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" font-style="normal" fill="rgb(71, 84, 92)" textLength="183.16" lengthAdjust="spacingAndGlyphs">Six services process meter</text>
+<text x="0" y="112.88" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" font-style="normal" fill="rgb(71, 84, 92)" textLength="181.66" lengthAdjust="spacingAndGlyphs">readings and flag unusual</text>
+<text x="0" y="135.75" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" font-style="normal" fill="rgb(71, 84, 92)" textLength="80.38" lengthAdjust="spacingAndGlyphs">energy use.</text>
+<text x="0" y="200" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="700" font-style="normal" fill="rgb(162, 70, 32)" textLength="184.73" lengthAdjust="spacingAndGlyphs">Java 21 / Kafka / Spring</text>
+<text x="0" y="217" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="700" font-style="normal" fill="rgb(162, 70, 32)" textLength="15.41" lengthAdjust="spacingAndGlyphs">AI</text>
+</svg>

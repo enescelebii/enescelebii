@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="208" height="227" viewBox="0 0 208 227" xml:space="preserve">
+<rect x="0" y="0" width="208" height="1" fill="rgb(58, 66, 72)"/>
+<text x="0" y="32" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" font-style="normal" letter-spacing="-0.7" fill="rgb(245, 242, 233)" textLength="119.61" lengthAdjust="spacingAndGlyphs">Banking System</text>
+<text x="190.08" y="33" font-family="Segoe UI Symbol, Arial, sans-serif" font-size="19" font-weight="400" font-style="normal" fill="rgb(239, 173, 128)" textLength="13.92" lengthAdjust="spacingAndGlyphs">↗</text>
+<text x="0" y="90" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" font-style="normal" fill="rgb(185, 193, 199)" textLength="202.75" lengthAdjust="spacingAndGlyphs">A saga reverses a debit if the</text>
+<text x="0" y="112.88" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" font-style="normal" fill="rgb(185, 193, 199)" textLength="170.34" lengthAdjust="spacingAndGlyphs">verification code expires</text>
+<text x="0" y="135.75" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" font-style="normal" fill="rgb(185, 193, 199)" textLength="119.34" lengthAdjust="spacingAndGlyphs">during a transfer.</text>
+<text x="0" y="200" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="700" font-style="normal" fill="rgb(239, 173, 128)" textLength="161.66" lengthAdjust="spacingAndGlyphs">Spring Boot / Kafka /</text>
+<text x="0" y="217" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="700" font-style="normal" fill="rgb(239, 173, 128)" textLength="38.5" lengthAdjust="spacingAndGlyphs">Redis</text>
+</svg>

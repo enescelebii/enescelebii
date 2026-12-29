@@ -8,9 +8,9 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 README_PATH = REPO_ROOT / "README.md"
 ASSETS_DIR = REPO_ROOT / "assets"
 
-EXPECTED_SVGS = ["hero.svg", "runtime.svg"]
+ANIMATED = ["hero.svg", "runtime.svg"]
 THEMES = ("dark", "light", "dark-mobile", "light-mobile")
-EXPECTED_PNGS = [
+SECTIONS = [
     "hero", "runtime", "linta", "arkel", "kars", "igdir", "tech", "dpoint",
     "ozgur", "stack", *(f"title{i}" for i in range(1, 6)),
     *(f"repo{i}" for i in range(6)),
@@ -46,7 +46,7 @@ FORBIDDEN_PATTERNS = [
 
 def test_assets_exist_and_valid() -> None:
     for theme in THEMES:
-        for svg_name in EXPECTED_SVGS:
+        for svg_name in ANIMATED:
             p = ASSETS_DIR / theme / svg_name
             assert p.exists(), f"Missing SVG: {p}"
             raw = p.read_text(encoding="utf-8")
@@ -56,19 +56,28 @@ def test_assets_exist_and_valid() -> None:
             assert "prefers-reduced-motion: reduce" in raw, f"Missing reduced-motion: {p}"
 
             assert "@keyframes" in raw and "<script" not in raw
-        for name in EXPECTED_PNGS:
-            p = ASSETS_DIR / theme / f"{name}.png"
-            assert p.read_bytes().startswith(b"\x89PNG\r\n\x1a\n"), p
+        for name in [*SECTIONS, "hero-still", "runtime-still"]:
+            p = ASSETS_DIR / theme / f"{name}.svg"
+            raw = p.read_text(encoding="utf-8")
+            root = ET.fromstring(raw)
+            assert root.findall(".//{*}text"), f"Missing vector text in {p}"
+            assert "<script" not in raw and "data:image/png" not in raw
+            if name in ("kars", "igdir"):
+                assert raw.count("data:image/webp") == 1
+            else:
+                assert not root.findall(".//{*}image"), f"Raster artwork in {p}"
+            if name.endswith("-still"):
+                assert "@keyframes" not in raw
 
 
 def test_readme_references_and_links() -> None:
     content = README_PATH.read_text(encoding="utf-8")
     refs = re.findall(r'(?:src|srcset)="([^"]+)"', content)
-    assert len(set(refs)) == len(THEMES) * (len(EXPECTED_SVGS) + len(EXPECTED_PNGS))
-    assert content.count("<picture>") == len(EXPECTED_PNGS)
+    assert len(set(refs)) == len(THEMES) * (len(ANIMATED) + len(SECTIONS))
+    assert content.count("<picture>") == len(SECTIONS)
     assert content.count("(prefers-reduced-motion: reduce)") == 8
     for ref in refs:
-        assert not ref.startswith("http"), f"External image dependency: {ref}"
+        assert ref.endswith(".svg") and not ref.startswith("http"), f"External image dependency: {ref}"
         assert (REPO_ROOT / ref).exists(), f"Broken local asset reference: {ref}"
 
     for url in REQUIRED_LINKS:
@@ -77,10 +86,10 @@ def test_readme_references_and_links() -> None:
         assert bad not in content, f"Forbidden pattern present: {bad}"
 
     # Verify visual priority order: Linta AI > ArkelOps > Karstayiz & Rota Igdir
-    p_linta = content.index("/linta.png")
-    p_arkel = content.index("/arkel.png")
-    p_kars = content.index("/kars.png")
-    p_igdir = content.index("/igdir.png")
+    p_linta = content.index("/linta.svg")
+    p_arkel = content.index("/arkel.svg")
+    p_kars = content.index("/kars.svg")
+    p_igdir = content.index("/igdir.svg")
     assert p_linta < p_arkel < p_kars < p_igdir
 
 
