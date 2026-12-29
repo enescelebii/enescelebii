@@ -1,121 +1,37 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/header.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/light/header.svg" />
-  <img src="assets/dark/header.svg" alt="Enes Çelebi — Backend & DevOps Engineer" width="100%" />
-</picture>
+<p><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/dark-mobile/hero.png"><source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="assets/light-mobile/hero.png"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/dark/hero.png"><source media="(prefers-reduced-motion: reduce)" srcset="assets/light/hero.png"><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/dark-mobile/hero.svg"><source media="(max-width: 700px)" srcset="assets/light-mobile/hero.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/dark/hero.svg"><img width="100%" src="assets/light/hero.svg" alt="Enes Çelebi · Backend &amp; DevOps Engineer · Istanbul, Türkiye · Open to work"></picture></p>
 
-<br />
+<p align="center"><a href="mailto:enescelebi222@gmail.com">Email</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/enescelebi1/">LinkedIn</a> &nbsp; · &nbsp; <a href="https://technatolia.com/">TECHNATOLIA</a></p>
 
-I design, ship, and operate distributed backend systems, AI infrastructure, and automated delivery pipelines. Currently leading backend architecture and DevOps at **[TECHNATOLIA](https://technatolia.com/)**, building production platforms across .NET, Java / Spring, Python, and containerized Linux / Kubernetes environments.
+<p><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/dark-mobile/title1.png"><source media="(max-width: 700px)" srcset="assets/light-mobile/title1.png"><source media="(prefers-color-scheme: dark)" srcset="assets/dark/title1.png"><img width="100%" src="assets/light/title1.png" alt="Production architecture"></picture></p>
 
-[LinkedIn](https://www.linkedin.com/in/enescelebi1/) &nbsp;·&nbsp; [Email](mailto:enescelebi222@gmail.com) &nbsp;·&nbsp; [TECHNATOLIA](https://technatolia.com/)
+<p><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/dark-mobile/runtime.png"><source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="assets/light-mobile/runtime.png"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/dark/runtime.png"><source media="(prefers-reduced-motion: reduce)" srcset="assets/light/runtime.png"><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/dark-mobile/runtime.svg"><source media="(max-width: 700px)" srcset="assets/light-mobile/runtime.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/dark/runtime.svg"><img width="100%" src="assets/light/runtime.svg" alt="Linta AI · OIDC and rate limits → .NET orchestration → hybrid retrieval → vLLM inference. GitHub Actions tests and scans changed services before release to GHCR."></picture></p>
 
----
+<p><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/dark-mobile/title2.png"><source media="(max-width: 700px)" srcset="assets/light-mobile/title2.png"><source media="(prefers-color-scheme: dark)" srcset="assets/dark/title2.png"><img width="100%" src="assets/light/title2.png" alt="Production systems"></picture></p>
 
-## Production Work
+<p><a href="https://linta.ai/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/dark-mobile/linta.png"><source media="(max-width: 700px)" srcset="assets/light-mobile/linta.png"><source media="(prefers-color-scheme: dark)" srcset="assets/dark/linta.png"><img width="100%" src="assets/light/linta.png" alt="Linta AI · I built the .NET orchestration layer and connected it to GPU inference and the desktop agent. Users approve local actions and can restore quarantined files."></picture></a></p>
 
-### [Linta AI](https://linta.ai/)
+<p><a href="https://arkelops.com/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/dark-mobile/arkel.png"><source media="(max-width: 700px)" srcset="assets/light-mobile/arkel.png"><source media="(prefers-color-scheme: dark)" srcset="assets/dark/arkel.png"><img width="100%" src="assets/light/arkel.png" alt="Arkelops · I connected QR-based field collection to campus reporting. The API checks each user’s role and location before granting access to a building or waste point."></picture></a></p>
 
-Enterprise distributed AI, cybersecurity platform, and cross-platform desktop incident response agent — architected and operated end to end at [TECHNATOLIA](https://technatolia.com/).
+<p align="center"><a href="https://karstayiz.org/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/dark-mobile/kars.png"><source media="(max-width: 700px)" srcset="assets/light-mobile/kars.png"><source media="(prefers-color-scheme: dark)" srcset="assets/dark/kars.png"><img width="49%" src="assets/light/kars.png" alt="Karstayız · Kars city guide and route planner"></picture></a> <a href="https://rotaigdir.com/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/dark-mobile/igdir.png"><source media="(max-width: 700px)" srcset="assets/light-mobile/igdir.png"><source media="(prefers-color-scheme: dark)" srcset="assets/dark/igdir.png"><img width="49%" src="assets/light/igdir.png" alt="Rota Iğdır · Iğdır travel guide and local attractions"></picture></a></p>
 
-<a href="https://linta.ai/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/dark/preview-linta.webp" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/light/preview-linta.webp" />
-    <img src="assets/dark/preview-linta.webp" alt="Linta AI — Live Production Workspace" width="100%" />
-  </picture>
-</a>
+I built **CityPortal** for both guides. Each city runs its own .NET and Next.js deployment with separate media storage, so editors can publish independently.
 
-- **Distributed Backend & AI Runtime:** Independently scalable monorepo combining an ASP.NET Core (.NET 10 LTS) Web API, .NET 10 AI Orchestration Engine, multi-GPU vLLM router, Python FastAPI hybrid RAG (Qdrant + BM25), MCP tool host, Keycloak OIDC/PKCE, and Redis distributed rate limiting.
-- **Defense-in-Depth Guardrails & Desktop Agent:** Three-layer LLM security (Meta Prompt Guard 2 `<15ms` on CPU, Spotlighting nonce RAG isolation, sliding-window streaming token guard) paired with **Linta Desktop** (.NET 10 + Avalonia for Windows, Linux, and macOS), running 19 local triage and remediation tools over SSE with explicit per-action approval cards and reversible encrypted quarantine.
-- **DevSecOps Delivery:** Monorepo GitHub Actions (`dorny/paths-filter`, self-hosted Linux matrix runners, Testcontainers PostgreSQL integration tests, Semgrep / Gitleaks / Trivy scans, multi-stage Docker builds, and GHCR semantic release gating).
+<p><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/dark-mobile/title3.png"><source media="(max-width: 700px)" srcset="assets/light-mobile/title3.png"><source media="(prefers-color-scheme: dark)" srcset="assets/dark/title3.png"><img width="100%" src="assets/light/title3.png" alt="Experience"></picture></p>
 
-<br />
+<p><a href="https://technatolia.com/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/dark-mobile/tech.png"><source media="(max-width: 700px)" srcset="assets/light-mobile/tech.png"><source media="(prefers-color-scheme: dark)" srcset="assets/dark/tech.png"><img width="100%" src="assets/light/tech.png" alt="TECHNATOLIA · Backend Developer · Architecture &amp; DevOps Lead · Feb 2026 – present · Istanbul, Türkiye. I lead backend design and production releases for Linta AI, Arkelops and CityPortal. I manage Linux deployments and CI pipelines for these services."></picture></a></p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/architecture.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/light/architecture.svg" />
-  <img src="assets/dark/architecture.svg" alt="Linta AI Distributed Runtime and DevSecOps Release Pipeline" width="100%" />
-</picture>
+<p><a href="https://dpointgroup.com/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/dark-mobile/dpoint.png"><source media="(max-width: 700px)" srcset="assets/light-mobile/dpoint.png"><source media="(prefers-color-scheme: dark)" srcset="assets/dark/dpoint.png"><img width="100%" src="assets/light/dpoint.png" alt="Dpointgroup · Backend Developer Intern · Jul – Sep 2025 · Barcelona, Spain. I built Python pipelines that kept marketplace prices up to date for researchers comparing products across different sellers."></picture></a></p>
 
-<br />
+<p><a href="https://www.ozguryazilim.com.tr/urun/tekir-yetenek-yonetim-sistemi/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/dark-mobile/ozgur.png"><source media="(max-width: 700px)" srcset="assets/light-mobile/ozgur.png"><source media="(prefers-color-scheme: dark)" srcset="assets/dark/ozgur.png"><img width="100%" src="assets/light/ozgur.png" alt="Özgür Yazılım · Software Engineering Intern · Jul – Sep 2024 · Türkiye. I worked on seven areas of Tekir’s hiring software, migrated catalog data and wrote Karate and JUnit tests for Spring Boot services."></picture></a></p>
 
-### [ArkelOps](https://arkelops.com/)
+<p><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/dark-mobile/title4.png"><source media="(max-width: 700px)" srcset="assets/light-mobile/title4.png"><source media="(prefers-color-scheme: dark)" srcset="assets/dark/title4.png"><img width="100%" src="assets/light/title4.png" alt="Open source"></picture></p>
 
-Enterprise zero-waste management platform (AYS) serving web administration and mobile field operations.
+<p align="center"><a href="https://github.com/enescelebii/Banking-System-SagaPattern-With-FraudService"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/dark-mobile/repo0.png"><source media="(max-width: 700px)" srcset="assets/light-mobile/repo0.png"><source media="(prefers-color-scheme: dark)" srcset="assets/dark/repo0.png"><img width="49%" src="assets/light/repo0.png" alt="Banking System · A saga reverses a debit if the verification code expires during a transfer. Spring Boot / Kafka / Redis"></picture></a> <a href="https://github.com/enescelebii/Home-Energy-Tracker-with-MicroServices"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/dark-mobile/repo1.png"><source media="(max-width: 700px)" srcset="assets/light-mobile/repo1.png"><source media="(prefers-color-scheme: dark)" srcset="assets/dark/repo1.png"><img width="49%" src="assets/light/repo1.png" alt="Home Energy Tracker · Six services process meter readings and flag unusual energy use. Java 21 / Kafka / Spring AI"></picture></a></p>
 
-<a href="https://arkelops.com/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/dark/preview-arkelops.webp" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/light/preview-arkelops.webp" />
-    <img src="assets/dark/preview-arkelops.webp" alt="ArkelOps (AYS) — Enterprise Zero Waste Management Platform" width="100%" />
-  </picture>
-</a>
+<p align="center"><a href="https://github.com/enescelebii/kafka-high-throughput-lab"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/dark-mobile/repo2.png"><source media="(max-width: 700px)" srcset="assets/light-mobile/repo2.png"><source media="(prefers-color-scheme: dark)" srcset="assets/dark/repo2.png"><img width="49%" src="assets/light/repo2.png" alt="Kafka High Throughput Lab · A local run processed 1 million messages in about 6 seconds with no final lag. Kafka / Java / Prometheus"></picture></a> <a href="https://github.com/enescelebii/Microservices-with-Kubernetes-and-Angular"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/dark-mobile/repo3.png"><source media="(max-width: 700px)" srcset="assets/light-mobile/repo3.png"><source media="(prefers-color-scheme: dark)" srcset="assets/dark/repo3.png"><img width="49%" src="assets/light/repo3.png" alt="Spring Boot Microservices · Trace an order across inventory and notification services. Docker / Kubernetes / Kafka"></picture></a></p>
 
-- **Backend Architecture & Authorization:** Modular .NET 8 / ASP.NET Core backend (CQRS / MediatR, PostgreSQL, EF Core) implementing hierarchical RBAC across organization, campus, zone, building, and waste-point levels via JWT claims and descendant checks.
-- **Field Workflows & Operations:** QR-code field collection and reporting pipelines supporting web admin and Expo mobile clients; managed Linux production infrastructure with Docker Compose, Nginx reverse proxy, and persistent volumes.
+<p align="center"><a href="https://github.com/enescelebii/Spring-Security-JWT-Asymmetric-Encryption"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/dark-mobile/repo4.png"><source media="(max-width: 700px)" srcset="assets/light-mobile/repo4.png"><source media="(prefers-color-scheme: dark)" srcset="assets/dark/repo4.png"><img width="49%" src="assets/light/repo4.png" alt="Spring Security JWT · Sign JWTs with an RSA private key and verify them with the public key. Spring Security / RSA / Docker"></picture></a> <a href="https://github.com/enescelebii/microservice-e-commerce-app"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/dark-mobile/repo5.png"><source media="(max-width: 700px)" srcset="assets/light-mobile/repo5.png"><source media="(prefers-color-scheme: dark)" srcset="assets/dark/repo5.png"><img width="49%" src="assets/light/repo5.png" alt="E-Commerce Microservices · Track requests across order, payment and notification services with Zipkin. Spring Cloud / Keycloak / Zipkin"></picture></a></p>
 
-<br />
+<p><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/dark-mobile/title5.png"><source media="(max-width: 700px)" srcset="assets/light-mobile/title5.png"><source media="(prefers-color-scheme: dark)" srcset="assets/dark/title5.png"><img width="100%" src="assets/light/title5.png" alt="Technical stack"></picture></p>
 
-### CityPortal — [Karstayiz](https://karstayiz.org/) & [Rota Iğdır](https://rotaigdir.com/)
-
-White-label city discovery, route planning, and CMS platform engineered for isolated on-premises city deployments.
-
-<p align="center">
-  <a href="https://karstayiz.org/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/dark/preview-karstayiz.webp" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/light/preview-karstayiz.webp" />
-      <img src="assets/dark/preview-karstayiz.webp" alt="Karstayiz — Live CityPortal Deployment for Kars" width="48.8%" />
-    </picture>
-  </a>&nbsp;&nbsp;<a href="https://rotaigdir.com/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/dark/preview-rotaigdir.webp" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/light/preview-rotaigdir.webp" />
-      <img src="assets/dark/preview-rotaigdir.webp" alt="Rota Iğdır — Live CityPortal Deployment for Iğdır" width="48.8%" />
-    </picture>
-  </a>
-</p>
-
-- Built with .NET 9 (Vertical Slice Architecture), Next.js 15 (React 19, App Router), PostgreSQL, and isolated Docker / Nginx stacks per city — including dynamic bilingual CMS orchestration and a custom ImageSharp / WebP local media pipeline eliminating third-party storage dependencies.
-
----
-
-## Experience
-
-**[TECHNATOLIA](https://technatolia.com/)** — Backend Developer, Architecture & DevOps Lead &nbsp;·&nbsp; *Feb 2026 – Present · Istanbul, Türkiye*
-- Lead backend architecture, distributed AI infrastructure, and CI/CD / DevSecOps across **Linta AI** (cloud platform + desktop agent), **ArkelOps (AYS)**, and **CityPortal** (**Karstayiz** & **Rota Iğdır**).
-
-**[DpointGroup](https://dpointgroup.com/)** — Backend Developer Intern &nbsp;·&nbsp; *Jul 2025 – Sep 2025 · Barcelona, Spain*
-- Built Python backend services and automated marketplace data-extraction pipelines powering real-time price comparison, market intelligence, and franchise evaluation.
-
-**[Özgür Yazılım A.Ş.](https://www.ozguryazilim.com.tr/)** — Software Engineering Intern (Tekir Talent Management) &nbsp;·&nbsp; *Jul 2024 – Sep 2024 · Türkiye*
-- Delivered production features across 7 enterprise HR modules (Java, Spring Boot, Telve, MongoDB), migrated catalog structures to `ValueStore`, authored Karate & JUnit integration tests, and resolved GitLab CI/CD, Jenkins, and LDAP pipeline issues.
-
----
-
-## Selected Open-Source Projects
-
-| Project | Focus | Stack |
-| :--- | :--- | :--- |
-| [**Banking-System-SagaPattern-With-FraudService**](https://github.com/enescelebii/Banking-System-SagaPattern-With-FraudService) | Saga orchestration, compensating transactions & real-time fraud detection | Java, Spring Boot, Kafka, Redis, Docker |
-| [**Home-Energy-Tracker-with-MicroServices**](https://github.com/enescelebii/Home-Energy-Tracker-with-MicroServices) | 6-service telemetry ingestion, alerting & Spring AI (Ollama) insights | Java 21, Kafka KRaft, Spring AI, Docker |
-| [**kafka-high-throughput-lab**](https://github.com/enescelebii/kafka-high-throughput-lab) | Producer throughput, partition parallelism & consumer lag benchmarks | Java, Apache Kafka, Prometheus |
-| [**Microservices-with-Kubernetes-and-Angular**](https://github.com/enescelebii/Microservices-with-Kubernetes-and-Angular) | Cloud-native K8s deployment, Keycloak OIDC & Grafana / Tempo / Loki | Spring Cloud, Kubernetes, OpenTelemetry |
-| [**Spring-Security-JWT-Asymmetric-Encryption**](https://github.com/enescelebii/Spring-Security-JWT-Asymmetric-Encryption) | RSA public/private key JWT auth with GitHub Actions & Oracle VPS deploy | Spring Security 6, RSA, Docker, CI/CD |
-| [**microservice-e-commerce-app**](https://github.com/enescelebii/microservice-e-commerce-app) | DDD bounded contexts, API Gateway, Eureka, Keycloak & Zipkin tracing | Spring Cloud, PostgreSQL, MongoDB, Zipkin |
-
----
-
-## Technical Stack
-
-| Domain | Technologies |
-| :--- | :--- |
-| **Backend & Architecture** | C# / .NET 8–10 LTS · Java / Spring Boot & Cloud · Python / FastAPI · CQRS / MediatR · Vertical Slice · REST / SSE |
-| **Distributed & AI Infra** | Apache Kafka (KRaft) · Redis / DragonflyDB · MCP · Multi-GPU vLLM · Qdrant · API Gateway / Eureka |
-| **DevOps, Cloud & Security** | Docker · Kubernetes · GitHub Actions · GitLab CI · Nginx · Linux · Keycloak OIDC · Semgrep / Trivy / Gitleaks |
-| **Data & Observability** | PostgreSQL · MongoDB · MySQL · EF Core / JPA · Testcontainers · Prometheus / Grafana · OpenTelemetry / Zipkin |
-
-<br />
-
-<sub><b>Education:</b> B.Sc. Computer Engineering, Karabük University (2021–2026, GPA 3.17) &nbsp;·&nbsp; <b>Current Focus:</b> CKA (Certified Kubernetes Administrator) &amp; Go for cloud-native tooling.</sub>
+<p><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/dark-mobile/stack.png"><source media="(max-width: 700px)" srcset="assets/light-mobile/stack.png"><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack.png"><img width="100%" src="assets/light/stack.png" alt="Backend C# · ASP.NET Core · Java · Spring Boot · Python · FastAPI / Data and messaging PostgreSQL · MongoDB · Redis · Kafka · Qdrant / Infrastructure Linux · Docker · Kubernetes · Nginx · GitHub Actions · GitLab CI / Security Keycloak · OIDC · RBAC · Semgrep · Trivy · Gitleaks / Observability OpenTelemetry · Prometheus · Grafana · Zipkin · BSc in Computer Engineering, Karabük University, 2026"></picture></p>

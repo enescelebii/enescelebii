@@ -1,4 +1,4 @@
-"""Validation suite for enescelebii GitHub Profile README (v2 editorial)."""
+"""Validation suite for enescelebii GitHub Profile README (animated portfolio)."""
 
 from pathlib import Path
 import re
@@ -8,12 +8,12 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 README_PATH = REPO_ROOT / "README.md"
 ASSETS_DIR = REPO_ROOT / "assets"
 
-EXPECTED_SVGS = ["header.svg", "architecture.svg"]
-EXPECTED_WEBPS = [
-    "preview-linta.webp",
-    "preview-arkelops.webp",
-    "preview-karstayiz.webp",
-    "preview-rotaigdir.webp",
+EXPECTED_SVGS = ["hero.svg", "runtime.svg"]
+THEMES = ("dark", "light", "dark-mobile", "light-mobile")
+EXPECTED_PNGS = [
+    "hero", "runtime", "linta", "arkel", "kars", "igdir", "tech", "dpoint",
+    "ozgur", "stack", *(f"title{i}" for i in range(1, 6)),
+    *(f"repo{i}" for i in range(6)),
 ]
 
 REQUIRED_LINKS = [
@@ -25,7 +25,7 @@ REQUIRED_LINKS = [
     "https://karstayiz.org/",
     "https://rotaigdir.com/",
     "https://dpointgroup.com/",
-    "https://www.ozguryazilim.com.tr/",
+    "https://www.ozguryazilim.com.tr/urun/tekir-yetenek-yonetim-sistemi/",
     "https://github.com/enescelebii/Banking-System-SagaPattern-With-FraudService",
     "https://github.com/enescelebii/Home-Energy-Tracker-with-MicroServices",
     "https://github.com/enescelebii/kafka-high-throughput-lab",
@@ -45,7 +45,7 @@ FORBIDDEN_PATTERNS = [
 
 
 def test_assets_exist_and_valid() -> None:
-    for theme in ("dark", "light"):
+    for theme in THEMES:
         for svg_name in EXPECTED_SVGS:
             p = ASSETS_DIR / theme / svg_name
             assert p.exists(), f"Missing SVG: {p}"
@@ -55,17 +55,18 @@ def test_assets_exist_and_valid() -> None:
             assert "viewBox" in root.attrib, f"Missing viewBox: {p}"
             assert "prefers-reduced-motion: reduce" in raw, f"Missing reduced-motion: {p}"
 
-        for webp_name in EXPECTED_WEBPS:
-            p = ASSETS_DIR / theme / webp_name
-            assert p.exists(), f"Missing preview: {p}"
-            size_kb = p.stat().st_size / 1024
-            assert 10 < size_kb < 450, f"Unexpected preview size ({size_kb:.1f} KB): {p}"
+            assert "@keyframes" in raw and "<script" not in raw
+        for name in EXPECTED_PNGS:
+            p = ASSETS_DIR / theme / f"{name}.png"
+            assert p.read_bytes().startswith(b"\x89PNG\r\n\x1a\n"), p
 
 
 def test_readme_references_and_links() -> None:
     content = README_PATH.read_text(encoding="utf-8")
     refs = re.findall(r'(?:src|srcset)="([^"]+)"', content)
-    assert len(refs) == (len(EXPECTED_SVGS) + len(EXPECTED_WEBPS)) * 3
+    assert len(set(refs)) == len(THEMES) * (len(EXPECTED_SVGS) + len(EXPECTED_PNGS))
+    assert content.count("<picture>") == len(EXPECTED_PNGS)
+    assert content.count("(prefers-reduced-motion: reduce)") == 8
     for ref in refs:
         assert not ref.startswith("http"), f"External image dependency: {ref}"
         assert (REPO_ROOT / ref).exists(), f"Broken local asset reference: {ref}"
@@ -76,10 +77,10 @@ def test_readme_references_and_links() -> None:
         assert bad not in content, f"Forbidden pattern present: {bad}"
 
     # Verify visual priority order: Linta AI > ArkelOps > Karstayiz & Rota Igdir
-    p_linta = content.index("preview-linta.webp")
-    p_arkel = content.index("preview-arkelops.webp")
-    p_kars = content.index("preview-karstayiz.webp")
-    p_igdir = content.index("preview-rotaigdir.webp")
+    p_linta = content.index("/linta.png")
+    p_arkel = content.index("/arkel.png")
+    p_kars = content.index("/kars.png")
+    p_igdir = content.index("/igdir.png")
     assert p_linta < p_arkel < p_kars < p_igdir
 
 
@@ -87,7 +88,7 @@ def main() -> None:
     for fn in (test_assets_exist_and_valid, test_readme_references_and_links):
         fn()
         print(f"PASS {fn.__name__}")
-    print("All v2 profile checks passed.")
+    print("All animated profile checks passed.")
 
 
 if __name__ == "__main__":
