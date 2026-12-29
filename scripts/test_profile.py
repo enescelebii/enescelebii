@@ -8,10 +8,10 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 README_PATH = REPO_ROOT / "README.md"
 ASSETS_DIR = REPO_ROOT / "assets"
 
-ANIMATED = ["hero.svg", "runtime.svg"]
+ANIMATED = ["hero-motion.svg", "runtime-motion.svg"]
 THEMES = ("dark", "light", "dark-mobile", "light-mobile")
 SECTIONS = [
-    "hero", "runtime", "linta", "arkel", "kars", "igdir", "tech", "dpoint",
+    "hero-motion", "runtime-motion", "linta", "arkel", "kars", "igdir", "tech", "dpoint",
     "ozgur", "stack", *(f"title{i}" for i in range(1, 6)),
     *(f"repo{i}" for i in range(6)),
 ]
