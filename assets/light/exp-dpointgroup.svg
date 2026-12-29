@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="146" viewBox="0 0 900 146" fill="none" role="img">
+
+<defs>
+<linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#F6F8FA"/></linearGradient>
+</defs>
+
+    <rect x="0.5" y="0.5" width="899" height="145" rx="11" fill="url(#cardBg)" stroke="#D0D7DE" stroke-width="1"/>
+    <line x1="26" y1="0" x2="26" y2="27" stroke="#D0D7DE" stroke-width="1.5"/><line x1="26" y1="41" x2="26" y2="146" stroke="#D0D7DE" stroke-width="1.5"/><circle cx="26" cy="34" r="5.5" fill="#FFFFFF" stroke="#6E7781" stroke-width="1.5"/>
+
+    <text x="48" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1F2328">DpointGroup<tspan dx="10" font-size="13.5" font-weight="500" fill="#57606A">·  Backend Developer Intern</tspan></text>
+
+    <text x="862" y="37" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.8" font-weight="600" fill="#6E7781">Jul 2025 – Sep 2025 · Barcelona, ES</text>
+    <g transform="translate(868,26)" stroke="#6E7781" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11L11 3"/><path d="M5 3H11V9"/></g>
+
+    <circle cx="52" cy="62" r="2" fill="#6E7781"/><text x="62" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#57606A">Developed Python backend services for real-time price comparison, market intelligence, and automated marketplace updates.</text>
+<circle cx="52" cy="82" r="2" fill="#6E7781"/><text x="62" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#57606A">Integrated external data feeds and improved extraction pipelines powering business analysis and franchise evaluation.</text>
+    <rect x="48" y="106" width="53" height="22" rx="5" fill="#F3F5F7" stroke="#D0D7DE" stroke-width="1"/><text x="74.5" y="120.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.0" font-weight="500" fill="#24292F">Python</text>
+<rect x="107" y="106" width="103" height="22" rx="5" fill="#F3F5F7" stroke="#D0D7DE" stroke-width="1"/><text x="158.5" y="120.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.0" font-weight="500" fill="#24292F">Data Pipelines</text>
+<rect x="216" y="106" width="115" height="22" rx="5" fill="#F3F5F7" stroke="#D0D7DE" stroke-width="1"/><text x="273.5" y="120.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.0" font-weight="500" fill="#24292F">Backend Services</text>
+<rect x="337" y="106" width="134" height="22" rx="5" fill="#F3F5F7" stroke="#D0D7DE" stroke-width="1"/><text x="404.0" y="120.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.0" font-weight="500" fill="#24292F">Market Intelligence</text>
+<rect x="477" y="106" width="78" height="22" rx="5" fill="#F3F5F7" stroke="#D0D7DE" stroke-width="1"/><text x="516.0" y="120.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.0" font-weight="500" fill="#24292F">Automation</text>
+    
+</svg>

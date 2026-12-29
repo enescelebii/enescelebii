@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="214" viewBox="0 0 900 214" fill="none" role="img">
+
+<defs>
+<linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#F6F8FA"/></linearGradient>
+</defs>
+<rect x="0.5" y="0.5" width="899" height="213" rx="12" fill="url(#cardBg)" stroke="#D0D7DE" stroke-width="1"/>
+<text x="24" y="29" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.8" font-weight="600" letter-spacing="0.8" fill="#1F2328">TECHNICAL STACK &amp; PRODUCTION TOOLING</text>
+<line x1="24" y1="42" x2="876" y2="42" stroke="#E1E6EC" stroke-width="1"/>
+<circle cx="28" cy="64" r="3" fill="#0969DA"/><text x="37" y="67.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.6" fill="#0969DA">BACKEND &amp; ARCH</text>
+<text x="24" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#57606A">Java · Spring Boot / Cloud</text>
+<text x="24" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#57606A">C# · .NET 8 / 9 / 10 LTS</text>
+<text x="24" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#57606A">Python · FastAPI</text>
+<text x="24" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#57606A">CQRS · MediatR · DDD</text>
+<text x="24" y="190" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#57606A">Vertical Slice · REST · SSE</text>
+<line x1="227" y1="54" x2="227" y2="196" stroke="#E1E6EC" stroke-width="1"/>
+<circle cx="241" cy="64" r="3" fill="#0969DA"/><text x="250" y="67.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.6" fill="#0969DA">DISTRIBUTED &amp; AI</text>
+<text x="237" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#57606A">Apache Kafka · KRaft</text>
+<text x="237" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#57606A">Redis · DragonflyDB Pub/Sub</text>
+<text x="237" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#57606A">API Gateway · Eureka</text>
+<text x="237" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#57606A">MCP · Multi-GPU vLLM</text>
+<text x="237" y="190" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#57606A">Qdrant Vector DB · BM25</text>
+<line x1="440" y1="54" x2="440" y2="196" stroke="#E1E6EC" stroke-width="1"/>
+<circle cx="454" cy="64" r="3" fill="#1A7F37"/><text x="463" y="67.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.6" fill="#1A7F37">DEVOPS &amp; CLOUD</text>
+<text x="450" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#57606A">Docker · Multi-Stage Builds</text>
+<text x="450" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#57606A">Kubernetes · Linux Ops</text>
+<text x="450" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#57606A">GitHub Actions · GitLab CI</text>
+<text x="450" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#57606A">Nginx · GHCR · Oracle VPS</text>
+<text x="450" y="190" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#57606A">Semgrep · Trivy · Gitleaks</text>
+<line x1="653" y1="54" x2="653" y2="196" stroke="#E1E6EC" stroke-width="1"/>
+<circle cx="667" cy="64" r="3" fill="#9A6700"/><text x="676" y="67.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.6" fill="#9A6700">DATA, SEC &amp; OBS</text>
+<text x="663" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#57606A">PostgreSQL · MongoDB · MySQL</text>
+<text x="663" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#57606A">Keycloak OIDC/PKCE · RBAC</text>
+<text x="663" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#57606A">RSA JWT · LLM Guardrails</text>
+<text x="663" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#57606A">Prometheus · Grafana · Zipkin</text>
+<text x="663" y="190" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#57606A">OpenTelemetry · Testcontainers</text>
+</svg>

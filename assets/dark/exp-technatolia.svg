@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="146" viewBox="0 0 900 146" fill="none" role="img">
+
+<defs>
+<linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#161B22"/><stop offset="100%" stop-color="#12171E"/></linearGradient>
+</defs>
+
+    <rect x="0.5" y="0.5" width="899" height="145" rx="11" fill="url(#cardBg)" stroke="#30363D" stroke-width="1"/><line x1="11" y1="1.5" x2="889" y2="1.5" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="26" y1="41" x2="26" y2="146" stroke="#30363D" stroke-width="1.5"/><circle cx="26" cy="34" r="6.5" fill="#10251A" stroke="#3FB950" stroke-width="1.5"/><circle cx="26" cy="34" r="2.8" fill="#3FB950"/>
+
+    <text x="48" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#F0F6FC">TECHNATOLIA<tspan dx="10" font-size="13.5" font-weight="500" fill="#58A6FF">·  Backend Developer — Architecture &amp; DevOps Lead</tspan></text>
+
+    <text x="862" y="37" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.8" font-weight="600" fill="#3FB950">Feb 2026 – Present · Istanbul, TR</text>
+    <g transform="translate(868,26)" stroke="#768390" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11L11 3"/><path d="M5 3H11V9"/></g>
+
+    <circle cx="52" cy="62" r="2" fill="#768390"/><text x="62" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#9DA7B3">Architected Linta AI distributed monorepo (.NET 10, FastAPI, Multi-GPU vLLM, Desktop Agent) &amp; GitHub Actions DevSecOps.</text>
+<circle cx="52" cy="82" r="2" fill="#768390"/><text x="62" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#9DA7B3">Delivered &amp; operate ArkelOps (AYS) zero-waste backend (.NET 8, CQRS, hierarchical RBAC) and CityPortal live deployments.</text>
+    <rect x="48" y="106" width="84" height="22" rx="5" fill="#1F242C" stroke="#30363D" stroke-width="1"/><text x="90.0" y="120.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.0" font-weight="500" fill="#C9D1D9">.NET 8/9/10</text>
+<rect x="138" y="106" width="103" height="22" rx="5" fill="#1F242C" stroke="#30363D" stroke-width="1"/><text x="189.5" y="120.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.0" font-weight="500" fill="#C9D1D9">Python FastAPI</text>
+<rect x="247" y="106" width="53" height="22" rx="5" fill="#1F242C" stroke="#30363D" stroke-width="1"/><text x="273.5" y="120.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.0" font-weight="500" fill="#C9D1D9">Docker</text>
+<rect x="306" y="106" width="103" height="22" rx="5" fill="#1F242C" stroke="#30363D" stroke-width="1"/><text x="357.5" y="120.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.0" font-weight="500" fill="#C9D1D9">GitHub Actions</text>
+<rect x="415" y="106" width="66" height="22" rx="5" fill="#1F242C" stroke="#30363D" stroke-width="1"/><text x="448.0" y="120.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.0" font-weight="500" fill="#C9D1D9">Keycloak</text>
+<rect x="487" y="106" width="78" height="22" rx="5" fill="#1F242C" stroke="#30363D" stroke-width="1"/><text x="526.0" y="120.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.0" font-weight="500" fill="#C9D1D9">PostgreSQL</text>
+<rect x="571" y="106" width="47" height="22" rx="5" fill="#1F242C" stroke="#30363D" stroke-width="1"/><text x="594.5" y="120.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.0" font-weight="500" fill="#C9D1D9">Redis</text>
+    
+</svg>

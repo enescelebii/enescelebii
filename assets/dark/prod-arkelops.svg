@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="174" viewBox="0 0 900 174" fill="none" role="img">
+
+<defs>
+<linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#161B22"/><stop offset="100%" stop-color="#12171E"/></linearGradient>
+</defs>
+
+    <rect x="0.5" y="0.5" width="899" height="173" rx="12" fill="url(#cardBg)" stroke="#30363D" stroke-width="1"/><line x1="12" y1="1.5" x2="888" y2="1.5" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+    <rect x="0.5" y="12" width="3.5" height="150" rx="1.75" fill="#3FB950"/>
+
+    <text x="26" y="30" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8" fill="#3FB950">02 · PRODUCTION PLATFORM · TECHNATOLIA</text>
+    <rect x="711" y="15" width="165" height="22" rx="11" fill="#10251A" stroke="#238636" stroke-width="1"/><circle cx="722" cy="26" r="3.2" fill="#3FB950"/><text x="731" y="29.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#3FB950">LIVE · arkelops.com ↗</text>
+
+    <text x="26" y="59" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19.5" font-weight="700" fill="#F0F6FC">ArkelOps (AYS)<tspan dx="10" font-size="13.8" font-weight="500" fill="#9DA7B3">—  Enterprise Zero Waste Management &amp; Field Operations Platform</tspan></text>
+
+    <text x="26" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" fill="#9DA7B3">Modular .NET 8 / ASP.NET Core backend engineered with CQRS, PostgreSQL &amp; EF Core serving web admin and mobile field apps.</text>
+    <text x="26" y="109" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" fill="#9DA7B3">Built hierarchical RBAC (organization → campus → zone → waste point) via JWT claims, QR tracking workflows, and Linux/Nginx prod ops.</text>
+
+    <rect x="26" y="136" width="54" height="22" rx="5" fill="#1F242C" stroke="#30363D" stroke-width="1"/><text x="53.0" y="150.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="500" fill="#C9D1D9">.NET 8</text>
+<rect x="86" y="136" width="92" height="22" rx="5" fill="#1F242C" stroke="#30363D" stroke-width="1"/><text x="132.0" y="150.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="500" fill="#C9D1D9">ASP.NET Core</text>
+<rect x="184" y="136" width="105" height="22" rx="5" fill="#1F242C" stroke="#30363D" stroke-width="1"/><text x="236.5" y="150.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="500" fill="#C9D1D9">CQRS / MediatR</text>
+<rect x="295" y="136" width="79" height="22" rx="5" fill="#1F242C" stroke="#30363D" stroke-width="1"/><text x="334.5" y="150.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="500" fill="#C9D1D9">PostgreSQL</text>
+<rect x="380" y="136" width="60" height="22" rx="5" fill="#1F242C" stroke="#30363D" stroke-width="1"/><text x="410.0" y="150.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="500" fill="#C9D1D9">EF Core</text>
+<rect x="446" y="136" width="124" height="22" rx="5" fill="#1F242C" stroke="#30363D" stroke-width="1"/><text x="508.0" y="150.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="500" fill="#C9D1D9">Hierarchical RBAC</text>
+<rect x="576" y="136" width="92" height="22" rx="5" fill="#1F242C" stroke="#30363D" stroke-width="1"/><text x="622.0" y="150.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="500" fill="#C9D1D9">QR Field Ops</text>
+<rect x="674" y="136" width="105" height="22" rx="5" fill="#1F242C" stroke="#30363D" stroke-width="1"/><text x="726.5" y="150.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="500" fill="#C9D1D9">Docker Compose</text>
+<rect x="785" y="136" width="48" height="22" rx="5" fill="#1F242C" stroke="#30363D" stroke-width="1"/><text x="809.0" y="150.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="500" fill="#C9D1D9">Nginx</text>
+    
+</svg>

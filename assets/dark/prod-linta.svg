@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="244" viewBox="0 0 900 244" fill="none" role="img">
+
+<defs>
+<linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#161B22"/><stop offset="100%" stop-color="#12171E"/></linearGradient>
+</defs>
+
+    <rect x="0.5" y="0.5" width="899" height="243" rx="12" fill="url(#cardBg)" stroke="#30363D" stroke-width="1"/><line x1="12" y1="1.5" x2="888" y2="1.5" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+    <rect x="0.5" y="12" width="3.5" height="220" rx="1.75" fill="#58A6FF"/>
+
+    <!-- Top meta -->
+    <text x="26" y="30" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8" fill="#58A6FF">01 · FLAGSHIP PRODUCTION SYSTEM · TECHNATOLIA</text>
+    <rect x="736" y="15" width="140" height="22" rx="11" fill="#10251A" stroke="#238636" stroke-width="1"/><circle cx="747" cy="26" r="3.2" fill="#3FB950"/><text x="756" y="29.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#3FB950">LIVE · linta.ai ↗</text>
+
+    <!-- Title -->
+    <text x="26" y="60" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#F0F6FC">Linta AI<tspan dx="10" font-size="13.8" font-weight="500" fill="#9DA7B3">—  Enterprise Distributed AI, Cybersecurity Platform &amp; Desktop Agent</tspan></text>
+
+    <!-- Two cohesive sub-panels: Cloud Platform + Desktop Agent (same project) -->
+    <rect x="26" y="76" width="416" height="114" rx="8" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+    <text x="40" y="96" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.6" fill="#58A6FF">CLOUD PLATFORM &amp; AI ORCHESTRATION</text>
+    <text x="40" y="117" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#9DA7B3">Independently scalable monorepo: .NET 10 Web API &amp; AI</text>
+    <text x="40" y="135" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#9DA7B3">Orchestrator, Multi-GPU vLLM router, Python FastAPI Hybrid</text>
+    <text x="40" y="153" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#9DA7B3">RAG (Qdrant + BM25), MCP host, and 3-layer LLM guardrails</text>
+    <text x="40" y="171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#9DA7B3">(CPU Prompt Guard 2 &lt;15ms + Streaming Token Guard).</text>
+
+    <rect x="458" y="76" width="418" height="114" rx="8" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+    <text x="472" y="96" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.6" fill="#D29922">LINTA DESKTOP · ENDPOINT INCIDENT AGENT</text>
+    <text x="472" y="117" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#9DA7B3">Cross-platform client (.NET 10, Avalonia) for Windows,</text>
+    <text x="472" y="135" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#9DA7B3">Linux &amp; macOS executing 19 local security triage and</text>
+    <text x="472" y="153" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#9DA7B3">remediation tools over SSE chat streams with explicit</text>
+    <text x="472" y="171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#9DA7B3">per-action user approval and encrypted quarantine.</text>
+
+    <rect x="26" y="204" width="84" height="22" rx="5" fill="#1F242C" stroke="#30363D" stroke-width="1"/><text x="68.0" y="218.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.0" font-weight="500" fill="#C9D1D9">.NET 10 LTS</text>
+<rect x="116" y="204" width="59" height="22" rx="5" fill="#1F242C" stroke="#30363D" stroke-width="1"/><text x="145.5" y="218.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.0" font-weight="500" fill="#C9D1D9">FastAPI</text>
+<rect x="181" y="204" width="103" height="22" rx="5" fill="#1F242C" stroke="#30363D" stroke-width="1"/><text x="232.5" y="218.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.0" font-weight="500" fill="#C9D1D9">Multi-GPU vLLM</text>
+<rect x="290" y="204" width="97" height="22" rx="5" fill="#1F242C" stroke="#30363D" stroke-width="1"/><text x="338.5" y="218.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.0" font-weight="500" fill="#C9D1D9">Qdrant + BM25</text>
+<rect x="393" y="204" width="36" height="22" rx="5" fill="#1F242C" stroke="#30363D" stroke-width="1"/><text x="411.0" y="218.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.0" font-weight="500" fill="#C9D1D9">MCP</text>
+<rect x="435" y="204" width="66" height="22" rx="5" fill="#1F242C" stroke="#30363D" stroke-width="1"/><text x="468.0" y="218.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.0" font-weight="500" fill="#C9D1D9">Avalonia</text>
+<rect x="507" y="204" width="103" height="22" rx="5" fill="#1F242C" stroke="#30363D" stroke-width="1"/><text x="558.5" y="218.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.0" font-weight="500" fill="#C9D1D9">Prompt Guard 2</text>
+<rect x="616" y="204" width="97" height="22" rx="5" fill="#1F242C" stroke="#30363D" stroke-width="1"/><text x="664.5" y="218.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.0" font-weight="500" fill="#C9D1D9">Keycloak OIDC</text>
+<rect x="719" y="204" width="47" height="22" rx="5" fill="#1F242C" stroke="#30363D" stroke-width="1"/><text x="742.5" y="218.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.0" font-weight="500" fill="#C9D1D9">Redis</text>
+<rect x="772" y="204" width="72" height="22" rx="5" fill="#1F242C" stroke="#30363D" stroke-width="1"/><text x="808.0" y="218.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.0" font-weight="500" fill="#C9D1D9">DevSecOps</text>
+    
+</svg>
