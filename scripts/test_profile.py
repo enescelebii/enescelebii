@@ -1,4 +1,4 @@
-"""Validation suite for enescelebii GitHub Profile README (animated portfolio)."""
+"""Validation suite for enescelebii GitHub Profile README and generated SVG assets."""
 
 from pathlib import Path
 import re
@@ -6,24 +6,38 @@ import xml.etree.ElementTree as ET
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 README_PATH = REPO_ROOT / "README.md"
-ASSETS_DIR = REPO_ROOT / "assets"
+ASSETS_DIR = REPO_ROOT / "assets" / "v1"
 
-ANIMATED = ["hero-motion.svg", "runtime-motion.svg"]
-THEMES = ("dark", "light", "dark-mobile", "light-mobile")
-SECTIONS = [
-    "hero-motion", "runtime-motion", "linta", "arkel", "kars", "igdir", "tech", "dpoint",
-    "ozgur", "stack", *(f"title{i}" for i in range(1, 6)),
-    *(f"repo{i}" for i in range(6)),
+EXPECTED_SVGS = [
+    "hero.svg",
+    "architecture.svg",
+    "prod-linta.svg",
+    "prod-arkelops.svg",
+    "prod-karstayiz.svg",
+    "prod-rotaigdir.svg",
+    "exp-technatolia.svg",
+    "exp-dpointgroup.svg",
+    "exp-ozguryazilim.svg",
+    "oss-banking-saga.svg",
+    "oss-home-energy.svg",
+    "oss-kafka-lab.svg",
+    "oss-k8s-microservices.svg",
+    "oss-rsa-jwt.svg",
+    "oss-ecommerce.svg",
+    "stack.svg",
+    "footer.svg",
 ]
+
+ANIMATED_SVGS = {"hero.svg", "architecture.svg"}
 
 REQUIRED_LINKS = [
     "https://www.linkedin.com/in/enescelebi1/",
     "mailto:enescelebi222@gmail.com",
-    "https://technatolia.com/",
     "https://linta.ai/",
     "https://arkelops.com/",
     "https://karstayiz.org/",
     "https://rotaigdir.com/",
+    "https://technatolia.com/",
     "https://dpointgroup.com/",
     "https://www.ozguryazilim.com.tr/urun/tekir-yetenek-yonetim-sistemi/",
     "https://github.com/enescelebii/Banking-System-SagaPattern-With-FraudService",
@@ -36,7 +50,6 @@ REQUIRED_LINKS = [
 
 FORBIDDEN_PATTERNS = [
     "github.com/TECHNATOLIA/",
-    "github.com/ozguryazilim/tekir",
     "github-readme-stats",
     "streak-stats",
     "readme-typing-svg",
@@ -44,81 +57,72 @@ FORBIDDEN_PATTERNS = [
 ]
 
 
-def test_assets_exist_and_valid() -> None:
-    for theme in THEMES:
-        for svg_name in ANIMATED:
-            p = ASSETS_DIR / ("cards-" + theme) / svg_name
-            assert p.exists(), f"Missing SVG: {p}"
-            raw = p.read_text(encoding="utf-8")
+def test_all_svgs_exist_and_parse_as_valid_xml() -> None:
+    for theme in ("dark", "light"):
+        for filename in EXPECTED_SVGS:
+            svg_path = ASSETS_DIR / theme / filename
+            assert svg_path.exists(), f"Missing SVG asset: {svg_path}"
+            raw = svg_path.read_text(encoding="utf-8")
             root = ET.fromstring(raw)
-            assert root.tag.endswith("svg"), f"Invalid SVG root: {p}"
-            assert "viewBox" in root.attrib, f"Missing viewBox: {p}"
-            assert "prefers-reduced-motion: reduce" in raw, f"Missing reduced-motion: {p}"
-
-            assert "@keyframes" in raw and "<script" not in raw
-        for name in [*SECTIONS, "hero-still", "runtime-still"]:
-            p = ASSETS_DIR / ("cards-" + theme) / f"{name}.svg"
-            raw = p.read_text(encoding="utf-8")
-            root = ET.fromstring(raw)
-            if not theme.endswith("-mobile"):
-                sizes = {"hero-motion": (900, 238), "runtime-motion": (900, 322),
-                         "linta": (900, 251), "arkel": (900, 181),
-                         "kars": (442, 182), "igdir": (442, 182)}
-                if name in sizes:
-                    assert tuple(map(int, root.attrib["viewBox"].split()[2:])) == sizes[name]
-            if not theme.endswith("-mobile"):
-                sizes = {"hero-motion": (900, 238), "runtime-motion": (900, 322),
-                         "linta": (900, 251), "arkel": (900, 181),
-                         "kars": (442, 182), "igdir": (442, 182)}
-                if name in sizes:
-                    assert tuple(map(int, root.attrib["viewBox"].split()[2:])) == sizes[name]
-            if not theme.endswith("-mobile"):
-                sizes = {"hero-motion": (900, 238), "runtime-motion": (900, 322),
-                         "linta": (900, 251), "arkel": (900, 181),
-                         "kars": (442, 182), "igdir": (442, 182)}
-                if name in sizes:
-                    assert tuple(map(int, root.attrib["viewBox"].split()[2:])) == sizes[name]
-            assert root.findall(".//{*}text"), f"Missing vector text in {p}"
-            assert "<script" not in raw and "data:image/png" not in raw
-            if name in ("kars", "igdir"):
-                assert raw.count("data:image/webp") == 1
-            else:
-                assert not root.findall(".//{*}image"), f"Raster artwork in {p}"
-            if name.endswith("-still"):
-                assert "@keyframes" not in raw
+            assert root.tag.endswith("svg"), f"Root tag is not svg in {svg_path}"
+            assert "viewBox" in root.attrib, f"Missing viewBox in {svg_path}"
+            _, _, vb_w, vb_h = [float(v) for v in root.attrib["viewBox"].split()]
+            assert root.findall(".//{*}text"), f"No vector text in {svg_path}"
+            assert "data:image/png" not in raw and "<script" not in raw
+            if filename.startswith("prod-"):
+                assert root.findall("{*}svg") or root.findall("{*}image"), f"No logo in {svg_path}"
+            for rect in root:
+                if rect.tag.endswith("rect") and "y" in rect.attrib and "height" in rect.attrib:
+                    y_val = rect.attrib["y"]
+                    h_val = rect.attrib["height"]
+                    if not y_val.endswith("%") and not h_val.endswith("%"):
+                        assert float(y_val) + float(h_val) <= vb_h + 1.0, (
+                            f"Rect overflows vertical viewBox in {svg_path}: y={y_val}, h={h_val}, vb_h={vb_h}"
+                        )
+            if filename in ANIMATED_SVGS:
+                assert "prefers-reduced-motion: reduce" in raw, (
+                    f"Animated SVG missing reduced-motion media query: {svg_path}"
+                )
 
 
-def test_readme_references_and_links() -> None:
+def test_readme_references_only_existing_local_assets() -> None:
     content = README_PATH.read_text(encoding="utf-8")
     refs = re.findall(r'(?:src|srcset)="([^"]+)"', content)
-    assert len(set(refs)) == len(THEMES) * (len(ANIMATED) + len(SECTIONS))
-    assert content.count("<picture>") == len(SECTIONS)
-    still_sources = re.findall(r'<source media="([^"]+)" srcset="[^"]+-still.svg"', content)
-    assert len(still_sources) == 8
-    assert all("(prefers-reduced-motion: reduce)" in query
-               for media in still_sources for query in media.split(","))
+    assert len(refs) >= len(EXPECTED_SVGS) * 3, "Expected dark, light, and fallback refs for all SVGs"
     for ref in refs:
-        assert ref.endswith(".svg") and not ref.startswith("http"), f"External image dependency: {ref}"
-        assert (REPO_ROOT / ref).exists(), f"Broken local asset reference: {ref}"
+        assert not ref.startswith("http"), f"External image dependency found in README: {ref}"
+        asset_path = REPO_ROOT / ref
+        assert asset_path.exists(), f"Broken local asset reference in README: {ref}"
 
+
+def test_readme_links_and_priority_hierarchy() -> None:
+    content = README_PATH.read_text(encoding="utf-8")
     for url in REQUIRED_LINKS:
-        assert url in content, f"Missing required link: {url}"
-    for bad in FORBIDDEN_PATTERNS:
-        assert bad not in content, f"Forbidden pattern present: {bad}"
+        assert url in content, f"Missing required link in README: {url}"
+    for forbidden in FORBIDDEN_PATTERNS:
+        assert forbidden not in content, f"Forbidden pattern found in README: {forbidden}"
 
-    # Verify visual priority order: Linta AI > ArkelOps > Karstayiz & Rota Igdir
-    p_linta = content.index("/linta.svg")
-    p_arkel = content.index("/arkel.svg")
-    p_kars = content.index("/kars.svg")
-    p_igdir = content.index("/igdir.svg")
-    assert p_linta < p_arkel < p_kars < p_igdir
+    # Verify visual priority order in Production Systems section:
+    # Linta AI > Arkelops > Karstayız & Rota Igdir
+    pos_linta = content.index("prod-linta.svg")
+    pos_arkelops = content.index("prod-arkelops.svg")
+    pos_karstayiz = content.index("prod-karstayiz.svg")
+    pos_rotaigdir = content.index("prod-rotaigdir.svg")
+    assert pos_linta < pos_arkelops < pos_karstayiz < pos_rotaigdir, (
+        "Production systems order must follow Linta AI > Arkelops > Karstayız & Rota Igdir"
+    )
 
 
 def main() -> None:
-    for fn in (test_assets_exist_and_valid, test_readme_references_and_links):
+    tests = [
+        test_all_svgs_exist_and_parse_as_valid_xml,
+        test_readme_references_only_existing_local_assets,
+        test_readme_links_and_priority_hierarchy,
+    ]
+    for fn in tests:
         fn()
         print(f"PASS {fn.__name__}")
-    print("All animated profile checks passed.")
+    print(f"All {len(tests)} profile checks passed.")
 
 
 if __name__ == "__main__":

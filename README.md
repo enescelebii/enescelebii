@@ -1,19 +1,155 @@
-<p><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 649px) and (prefers-color-scheme: dark), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 991px) and (prefers-color-scheme: dark)" srcset="assets/cards-dark-mobile/hero-still.svg"><source media="(prefers-reduced-motion: reduce) and (max-width: 649px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 991px)" srcset="assets/cards-light-mobile/hero-still.svg"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/cards-dark/hero-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/cards-light/hero-still.svg"><source media="(max-width: 649px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 991px) and (prefers-color-scheme: dark)" srcset="assets/cards-dark-mobile/hero-motion.svg"><source media="(max-width: 649px), (min-width: 768px) and (max-width: 991px)" srcset="assets/cards-light-mobile/hero-motion.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cards-dark/hero-motion.svg"><img width="100%" src="assets/cards-light/hero-motion.svg" alt="Enes Çelebi · Backend &amp; DevOps Engineer · Istanbul, Türkiye · Open to work"></picture></p>
+<div align="center">
 
-<p align="center"><a href="mailto:enescelebi222@gmail.com">Email</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/enescelebi1/">LinkedIn</a> &nbsp; · &nbsp; <a href="https://technatolia.com/">TECHNATOLIA</a><br>
-<picture><source media="(max-width: 649px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 991px) and (prefers-color-scheme: dark)" srcset="assets/cards-dark-mobile/title1.svg"><source media="(max-width: 649px), (min-width: 768px) and (max-width: 991px)" srcset="assets/cards-light-mobile/title1.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cards-dark/title1.svg"><img width="100%" src="assets/cards-light/title1.svg" alt="Production architecture"></picture><br>
-<picture><source media="(prefers-reduced-motion: reduce) and (max-width: 649px) and (prefers-color-scheme: dark), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 991px) and (prefers-color-scheme: dark)" srcset="assets/cards-dark-mobile/runtime-still.svg"><source media="(prefers-reduced-motion: reduce) and (max-width: 649px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 991px)" srcset="assets/cards-light-mobile/runtime-still.svg"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/cards-dark/runtime-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/cards-light/runtime-still.svg"><source media="(max-width: 649px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 991px) and (prefers-color-scheme: dark)" srcset="assets/cards-dark-mobile/runtime-motion.svg"><source media="(max-width: 649px), (min-width: 768px) and (max-width: 991px)" srcset="assets/cards-light-mobile/runtime-motion.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cards-dark/runtime-motion.svg"><img width="100%" src="assets/cards-light/runtime-motion.svg" alt="Linta AI · OIDC and rate limits → .NET orchestration → hybrid retrieval → vLLM inference. GitHub Actions tests and scans changed services before release to GHCR."></picture><br>
-<picture><source media="(max-width: 649px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 991px) and (prefers-color-scheme: dark)" srcset="assets/cards-dark-mobile/title2.svg"><source media="(max-width: 649px), (min-width: 768px) and (max-width: 991px)" srcset="assets/cards-light-mobile/title2.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cards-dark/title2.svg"><img width="100%" src="assets/cards-light/title2.svg" alt="Production systems"></picture><br>
-<a href="https://linta.ai/"><picture><source media="(max-width: 649px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 991px) and (prefers-color-scheme: dark)" srcset="assets/cards-dark-mobile/linta.svg"><source media="(max-width: 649px), (min-width: 768px) and (max-width: 991px)" srcset="assets/cards-light-mobile/linta.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cards-dark/linta.svg"><img width="100%" src="assets/cards-light/linta.svg" alt="Linta AI · I built the .NET orchestration layer and connected it to GPU inference and the desktop agent. Users approve local actions and can restore quarantined files."></picture></a><br>
-<a href="https://arkelops.com/"><picture><source media="(max-width: 649px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 991px) and (prefers-color-scheme: dark)" srcset="assets/cards-dark-mobile/arkel.svg"><source media="(max-width: 649px), (min-width: 768px) and (max-width: 991px)" srcset="assets/cards-light-mobile/arkel.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cards-dark/arkel.svg"><img width="100%" src="assets/cards-light/arkel.svg" alt="Arkelops · I connected QR-based field collection to campus reporting. The API checks each user’s role and location before granting access to a building or waste point."></picture></a><br>
-<a href="https://karstayiz.org/"><picture><source media="(max-width: 649px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 991px) and (prefers-color-scheme: dark)" srcset="assets/cards-dark-mobile/kars.svg"><source media="(max-width: 649px), (min-width: 768px) and (max-width: 991px)" srcset="assets/cards-light-mobile/kars.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cards-dark/kars.svg"><img width="49%" src="assets/cards-light/kars.svg" alt="Karstayız · Kars city guide and route planner"></picture></a> <a href="https://rotaigdir.com/"><picture><source media="(max-width: 649px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 991px) and (prefers-color-scheme: dark)" srcset="assets/cards-dark-mobile/igdir.svg"><source media="(max-width: 649px), (min-width: 768px) and (max-width: 991px)" srcset="assets/cards-light-mobile/igdir.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cards-dark/igdir.svg"><img width="49%" src="assets/cards-light/igdir.svg" alt="Rota Iğdır · Iğdır travel guide and local attractions"></picture></a><br>
-<picture><source media="(max-width: 649px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 991px) and (prefers-color-scheme: dark)" srcset="assets/cards-dark-mobile/title3.svg"><source media="(max-width: 649px), (min-width: 768px) and (max-width: 991px)" srcset="assets/cards-light-mobile/title3.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cards-dark/title3.svg"><img width="100%" src="assets/cards-light/title3.svg" alt="Experience"></picture><br>
-<a href="https://technatolia.com/"><picture><source media="(max-width: 649px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 991px) and (prefers-color-scheme: dark)" srcset="assets/cards-dark-mobile/tech.svg"><source media="(max-width: 649px), (min-width: 768px) and (max-width: 991px)" srcset="assets/cards-light-mobile/tech.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cards-dark/tech.svg"><img width="100%" src="assets/cards-light/tech.svg" alt="TECHNATOLIA · Backend Developer · Architecture &amp; DevOps Lead · Feb 2026 – present · Istanbul, Türkiye. I lead backend design and production releases for Linta AI, Arkelops and CityPortal. I manage Linux deployments and CI pipelines for these services."></picture></a><br>
-<a href="https://dpointgroup.com/"><picture><source media="(max-width: 649px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 991px) and (prefers-color-scheme: dark)" srcset="assets/cards-dark-mobile/dpoint.svg"><source media="(max-width: 649px), (min-width: 768px) and (max-width: 991px)" srcset="assets/cards-light-mobile/dpoint.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cards-dark/dpoint.svg"><img width="100%" src="assets/cards-light/dpoint.svg" alt="Dpointgroup · Backend Developer Intern · Jul – Sep 2025 · Barcelona, Spain. I built Python pipelines that kept marketplace prices up to date for researchers comparing products across different sellers."></picture></a><br>
-<a href="https://www.ozguryazilim.com.tr/urun/tekir-yetenek-yonetim-sistemi/"><picture><source media="(max-width: 649px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 991px) and (prefers-color-scheme: dark)" srcset="assets/cards-dark-mobile/ozgur.svg"><source media="(max-width: 649px), (min-width: 768px) and (max-width: 991px)" srcset="assets/cards-light-mobile/ozgur.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cards-dark/ozgur.svg"><img width="100%" src="assets/cards-light/ozgur.svg" alt="Özgür Yazılım · Software Engineering Intern · Jul – Sep 2024 · Türkiye. I worked on seven areas of Tekir’s hiring software, migrated catalog data and wrote Karate and JUnit tests for Spring Boot services."></picture></a><br>
-<picture><source media="(max-width: 649px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 991px) and (prefers-color-scheme: dark)" srcset="assets/cards-dark-mobile/title4.svg"><source media="(max-width: 649px), (min-width: 768px) and (max-width: 991px)" srcset="assets/cards-light-mobile/title4.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cards-dark/title4.svg"><img width="100%" src="assets/cards-light/title4.svg" alt="Open source"></picture><br>
-<a href="https://github.com/enescelebii/Banking-System-SagaPattern-With-FraudService"><picture><source media="(max-width: 649px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 991px) and (prefers-color-scheme: dark)" srcset="assets/cards-dark-mobile/repo0.svg"><source media="(max-width: 649px), (min-width: 768px) and (max-width: 991px)" srcset="assets/cards-light-mobile/repo0.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cards-dark/repo0.svg"><img width="49%" src="assets/cards-light/repo0.svg" alt="Banking System · A saga reverses a debit if the verification code expires during a transfer. Spring Boot / Kafka / Redis"></picture></a> <a href="https://github.com/enescelebii/Home-Energy-Tracker-with-MicroServices"><picture><source media="(max-width: 649px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 991px) and (prefers-color-scheme: dark)" srcset="assets/cards-dark-mobile/repo1.svg"><source media="(max-width: 649px), (min-width: 768px) and (max-width: 991px)" srcset="assets/cards-light-mobile/repo1.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cards-dark/repo1.svg"><img width="49%" src="assets/cards-light/repo1.svg" alt="Home Energy Tracker · Six services process meter readings and flag unusual energy use. Java 21 / Kafka / Spring AI"></picture></a><br>
-<a href="https://github.com/enescelebii/kafka-high-throughput-lab"><picture><source media="(max-width: 649px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 991px) and (prefers-color-scheme: dark)" srcset="assets/cards-dark-mobile/repo2.svg"><source media="(max-width: 649px), (min-width: 768px) and (max-width: 991px)" srcset="assets/cards-light-mobile/repo2.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cards-dark/repo2.svg"><img width="49%" src="assets/cards-light/repo2.svg" alt="Kafka High Throughput Lab · A local run processed 1 million messages in about 6 seconds with no final lag. Kafka / Java / Prometheus"></picture></a> <a href="https://github.com/enescelebii/Microservices-with-Kubernetes-and-Angular"><picture><source media="(max-width: 649px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 991px) and (prefers-color-scheme: dark)" srcset="assets/cards-dark-mobile/repo3.svg"><source media="(max-width: 649px), (min-width: 768px) and (max-width: 991px)" srcset="assets/cards-light-mobile/repo3.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cards-dark/repo3.svg"><img width="49%" src="assets/cards-light/repo3.svg" alt="Spring Boot Microservices · Trace an order across inventory and notification services. Docker / Kubernetes / Kafka"></picture></a><br>
-<a href="https://github.com/enescelebii/Spring-Security-JWT-Asymmetric-Encryption"><picture><source media="(max-width: 649px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 991px) and (prefers-color-scheme: dark)" srcset="assets/cards-dark-mobile/repo4.svg"><source media="(max-width: 649px), (min-width: 768px) and (max-width: 991px)" srcset="assets/cards-light-mobile/repo4.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cards-dark/repo4.svg"><img width="49%" src="assets/cards-light/repo4.svg" alt="Spring Security JWT · Sign JWTs with an RSA private key and verify them with the public key. Spring Security / RSA / Docker"></picture></a> <a href="https://github.com/enescelebii/microservice-e-commerce-app"><picture><source media="(max-width: 649px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 991px) and (prefers-color-scheme: dark)" srcset="assets/cards-dark-mobile/repo5.svg"><source media="(max-width: 649px), (min-width: 768px) and (max-width: 991px)" srcset="assets/cards-light-mobile/repo5.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cards-dark/repo5.svg"><img width="49%" src="assets/cards-light/repo5.svg" alt="E-Commerce Microservices · Track requests across order, payment and notification services with Zipkin. Spring Cloud / Keycloak / Zipkin"></picture></a><br>
-<picture><source media="(max-width: 649px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 991px) and (prefers-color-scheme: dark)" srcset="assets/cards-dark-mobile/title5.svg"><source media="(max-width: 649px), (min-width: 768px) and (max-width: 991px)" srcset="assets/cards-light-mobile/title5.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cards-dark/title5.svg"><img width="100%" src="assets/cards-light/title5.svg" alt="Technical stack"></picture><br>
-<picture><source media="(max-width: 649px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 991px) and (prefers-color-scheme: dark)" srcset="assets/cards-dark-mobile/stack.svg"><source media="(max-width: 649px), (min-width: 768px) and (max-width: 991px)" srcset="assets/cards-light-mobile/stack.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cards-dark/stack.svg"><img width="100%" src="assets/cards-light/stack.svg" alt="Backend C# · ASP.NET Core · Java · Spring Boot · Python · FastAPI / Data and messaging PostgreSQL · MongoDB · Redis · Kafka · Qdrant / Infrastructure Linux · Docker · Kubernetes · Nginx · GitHub Actions · GitLab CI / Security Keycloak · OIDC · RBAC · Semgrep · Trivy · Gitleaks / Observability OpenTelemetry · Prometheus · Grafana · Zipkin · BSc in Computer Engineering, Karabük University, 2026"></picture></p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/v1/dark/hero-still.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/v1/light/hero-still.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/v1/dark/hero.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/v1/light/hero.svg" />
+  <img src="assets/v1/light/hero.svg" alt="Enes Çelebi — Backend & DevOps Engineer" width="100%" />
+</picture>
+
+<br />
+
+[LinkedIn](https://www.linkedin.com/in/enescelebi1/) &nbsp;·&nbsp; [Email](mailto:enescelebi222@gmail.com) &nbsp;·&nbsp; [TECHNATOLIA](https://technatolia.com/)
+
+</div>
+
+### Architecture
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/v1/dark/architecture-still.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/v1/light/architecture-still.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/v1/dark/architecture.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/v1/light/architecture.svg" />
+  <img src="assets/v1/light/architecture.svg" alt="Production Distributed AI Runtime and DevSecOps Delivery Architecture" width="100%" />
+</picture>
+
+### Products
+
+<p>
+  <a href="https://linta.ai/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/v1/dark/prod-linta.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/v1/light/prod-linta.svg" />
+      <img src="assets/v1/light/prod-linta.svg" alt="Linta AI — Cybersecurity assistant and desktop agent" width="100%" />
+    </picture>
+  </a>
+</p>
+
+<p>
+  <a href="https://arkelops.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/v1/dark/prod-arkelops.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/v1/light/prod-arkelops.svg" />
+      <img src="assets/v1/light/prod-arkelops.svg" alt="Arkelops (AYS) — Waste management platform" width="100%" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://karstayiz.org/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/v1/dark/prod-karstayiz.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/v1/light/prod-karstayiz.svg" />
+      <img src="assets/v1/light/prod-karstayiz.svg" alt="Karstayız — CityPortal Live Deployment" width="49%" />
+    </picture>
+  </a>
+  <a href="https://rotaigdir.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/v1/dark/prod-rotaigdir.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/v1/light/prod-rotaigdir.svg" />
+      <img src="assets/v1/light/prod-rotaigdir.svg" alt="Rota Iğdır — CityPortal Live Deployment" width="49%" />
+    </picture>
+  </a>
+</p>
+
+### Experience
+
+<a href="https://technatolia.com/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/v1/dark/exp-technatolia.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/v1/light/exp-technatolia.svg" />
+    <img src="assets/v1/light/exp-technatolia.svg" alt="TECHNATOLIA — Backend Developer, Architecture & DevOps Lead" width="100%" />
+  </picture>
+</a>
+<a href="https://dpointgroup.com/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/v1/dark/exp-dpointgroup.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/v1/light/exp-dpointgroup.svg" />
+    <img src="assets/v1/light/exp-dpointgroup.svg" alt="Dpointgroup — Backend Developer Intern (Barcelona)" width="100%" />
+  </picture>
+</a>
+<a href="https://www.ozguryazilim.com.tr/urun/tekir-yetenek-yonetim-sistemi/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/v1/dark/exp-ozguryazilim.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/v1/light/exp-ozguryazilim.svg" />
+    <img src="assets/v1/light/exp-ozguryazilim.svg" alt="Özgür Yazılım A.Ş. — Software Engineering Intern (Tekir OSS)" width="100%" />
+  </picture>
+</a>
+
+### Open source
+
+<p align="center">
+  <a href="https://github.com/enescelebii/Banking-System-SagaPattern-With-FraudService">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/v1/dark/oss-banking-saga.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/v1/light/oss-banking-saga.svg" />
+      <img src="assets/v1/light/oss-banking-saga.svg" alt="Banking System — Saga Pattern with Fraud Service" width="49%" />
+    </picture>
+  </a>
+  <a href="https://github.com/enescelebii/Home-Energy-Tracker-with-MicroServices">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/v1/dark/oss-home-energy.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/v1/light/oss-home-energy.svg" />
+      <img src="assets/v1/light/oss-home-energy.svg" alt="Home Energy Tracker Microservices" width="49%" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/enescelebii/kafka-high-throughput-lab">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/v1/dark/oss-kafka-lab.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/v1/light/oss-kafka-lab.svg" />
+      <img src="assets/v1/light/oss-kafka-lab.svg" alt="Kafka High-Throughput Benchmark Lab" width="49%" />
+    </picture>
+  </a>
+  <a href="https://github.com/enescelebii/Microservices-with-Kubernetes-and-Angular">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/v1/dark/oss-k8s-microservices.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/v1/light/oss-k8s-microservices.svg" />
+      <img src="assets/v1/light/oss-k8s-microservices.svg" alt="Microservices with Kubernetes and Angular" width="49%" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/enescelebii/Spring-Security-JWT-Asymmetric-Encryption">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/v1/dark/oss-rsa-jwt.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/v1/light/oss-rsa-jwt.svg" />
+      <img src="assets/v1/light/oss-rsa-jwt.svg" alt="Spring Security RSA Asymmetric JWT" width="49%" />
+    </picture>
+  </a>
+  <a href="https://github.com/enescelebii/microservice-e-commerce-app">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/v1/dark/oss-ecommerce.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/v1/light/oss-ecommerce.svg" />
+      <img src="assets/v1/light/oss-ecommerce.svg" alt="Microservice E-Commerce Platform" width="49%" />
+    </picture>
+  </a>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/v1/dark/stack.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/v1/light/stack.svg" />
+  <img src="assets/v1/light/stack.svg" alt="Technical stack and Production Tooling Matrix" width="100%" />
+</picture>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/v1/dark/footer.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/v1/light/footer.svg" />
+  <img src="assets/v1/light/footer.svg" alt="Education and languages" width="100%" />
+</picture>
