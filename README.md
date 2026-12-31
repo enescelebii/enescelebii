@@ -40,7 +40,7 @@ I lead backend architecture and DevOps at [TECHNATOLIA](https://technatolia.com/
 ## Products
 
 ### <img src="assets/v1/logos/linta.svg" width="22" alt=""> [Linta AI](https://linta.ai/)
-**Cybersecurity assistant with a desktop agent for Windows, macOS and Linux.** I separated document search from GPU inference so each can scale on its own. I also built the approval flow: the agent asks before every local action, and quarantined files can be restored.
+**Cybersecurity assistant for the web, mobile and Windows desktop.** It researches CVEs, checks suspicious links and emails, and reviews code. I separated document search from GPU inference so each can scale on its own. I also built the desktop agent's approval flow: it asks before every local action, and quarantined files can be restored.
 
 `.NET 10` `FastAPI` `vLLM` `Qdrant` `Keycloak` `Redis` `Avalonia`
 
@@ -57,7 +57,7 @@ I lead backend architecture and DevOps at [TECHNATOLIA](https://technatolia.com/
 `.NET 8` `ASP.NET Core` `EF Core` `PostgreSQL` `Docker` `Nginx`
 
 ### CityPortal: [Karstayız](https://karstayiz.org/) and [Rota Iğdır](https://rotaigdir.com/)
-**One self-hosted city guide platform, live in two cities.** Editors can change pages, routes and attractions without a software release. Images are processed and stored locally, so no outside media service is needed.
+**One self-hosted city guide platform, live in Kars and Iğdır.** Visitors can explore places on a map and plan their own routes. Editors can update that content without a software release. Images are processed and stored locally, so no outside media service is needed.
 
 `.NET 9` `Next.js 15` `React 19` `PostgreSQL` `ImageSharp` `Docker`
 
