@@ -20,12 +20,15 @@ def test_images_exist_and_svgs_parse():
 
 
 def test_svgs_match_generator():
-    for theme, t in build_profile.THEMES.items():
-        for size in ("wide", "narrow"):
-            for name in ("hero", "architecture"):
-                path = build_profile.OUT / f"{name}-{size}-{theme}.svg"
-                expected = getattr(build_profile, name)(t, size == "narrow")
-                assert path.read_text(encoding="utf-8") == expected, f"Stale: {path.name}"
+    for name, expected in build_profile.build().items():
+        assert (build_profile.OUT / name).read_text(encoding="utf-8") == expected, f"Stale: {name}"
+
+
+def test_glyph_references_resolve():
+    for name, content in build_profile.build().items():
+        ids = set(re.findall(r'id="([^"]+)"', content))
+        used = set(re.findall(r'href="#([^"]+)"', content)) | set(re.findall(r"url\(#([^)]+)\)", content))
+        assert used <= ids, f"{name}: missing {used - ids}"
 
 
 def test_section_links_resolve():
